@@ -17,7 +17,7 @@
 
 
 ###Academic Appointments
-- Founding Director, Center for Spatial Sciences, University of California, Riverside
+- Founding Director, Center for Geospatial Sciences, University of California, Riverside
 - Professor, School of Public Policy, University of California, Riverside
 - Faculty Research Affiliate Regional Research Institute, West Virginia
   University

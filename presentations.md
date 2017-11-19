@@ -2,6 +2,7 @@
 ### Presentations
 
 #### Invited Lectures
+1. 2017 Rey, S.J. "Spatial distribution dynamics and regional income inequality." Tod Spieker Colloquium, Department of Geography, University of California, Los Angeles. November.
 1. 2017 Rey, S.J. "New Approaches for Spatial Distribution Dynamics." University of Colorado, Boulder. March.
 1. 2017 Rey, S.J. "Spatial Distribution Dynamics with PySAL." University of Liverpool. March.
 1. 2017 Rey, S.J. "Python Spatial Analysis Library: Lessons from Open Source in the Academy." King's College London. March.
@@ -473,8 +474,7 @@ GeoPython. Basil, Switzerland. June.
    Econometric and Input-Output Models." Paper presented at the Community
    Planning and Analysis Network Meeting, Santa Fe, NM, November.
 1. 1998 Rey, S.J. and N.C.  Clement, "The San Diego Economic Information and
-   Modeling Project." Network of Border Economists, El Paso, Texas, April 27,
-   1998.
+   Modeling Project." Network of Border Economists, El Paso, Texas, April.
 1. 1998 Rey, S.J. and B.D. Montouri. "U.S. regional income convergence: A
    spatial econometric perspective." Western Regional Science Association
    Meetings. Monterey, CA. February.
