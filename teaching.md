@@ -3,6 +3,7 @@
 
 #### Short and Invited Courses
 
+- Spatial Data Analysis with PySal and GeoDaSpace (RSAI 2017, Vancouver, BC)
 - Spatial Data Analysis with PySal and GeoDaSpace (RSAI 2016, Minneapolis, Minnesota)
 - Geographic Data Science with PySAL and the pydata Stack (SciPy 2016, Austin
   Texas)
@@ -20,6 +21,9 @@
 - Introduction to Exploratory Spatial Data Analysis (West Virginia
    University)
 - Python for Spatial Analysis (University of California, Santa Barbara)
+
+#### University of California
+- GIS for Public Policy
 
 #### Arizona State University
 
@@ -48,6 +52,8 @@
 
 #### Post Doctoral Positions
 
+- 2018- Su Han.* Neighborhoods in Space-Time Contexts
+- 2018- Elijah Knaap.* Spatial Distribution Dynamics
 - 2009 Myrna L. Sastre Gutierrez.* Regional Dynamics,
   Convergence, and Space in Mexico
 - 2005 Juan Carlos Duque.* Integrating Industrial and Spatial
@@ -59,11 +65,12 @@
 
 - Wei Kang.* Arizona State University.
 - Joanna Merson. Arizona State University.
-- Taylor Oshan. Arizona State University
-- Levi Wolf.* Arizona State University.
+- Hu Shao.* Arizona State University
 
 #### Doctoral Completed
 
+- 2017 Taylor Oshan. Arizona State University
+- 2017 Levi Wolf.* Arizona State University.
 - 2017 Janet Reyna. Arizona State University.
 - 2017 Marynia Kolak. Arizona State University
 - 2017 Chao Fan. Arizona State University.
