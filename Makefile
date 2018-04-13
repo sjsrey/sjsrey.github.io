@@ -1,5 +1,6 @@
 UNAME := $(shell uname)
 
+
 SSH_HOST=198.199.100.84
 SSH_PORT=22
 SSH_USER=serge
@@ -20,6 +21,21 @@ latex:
 	pandoc full.md -o full.tex
 	cat head.tex full.tex tail.tex > rey_cv.tex
 	xelatex rey_cv.tex
+	rm full.tex *.log *.aux 
+
+latex1:
+	cat appointments.md pubs.md > p1.md
+	cat p1.md presentations.md grants.md teaching.md > p2.md
+	cat p2.md service.md > full.md
+	rm p1.md p2.md
+	pandoc -N full.md -o full.tex
+	sed s/section{/section\*{/ <full.tex >tmp
+	mv tmp full.tex
+	cat newhead.tex full.tex newfooter.tex > rey_cv.tex
+	sed 's/\\textasciitilde{}/\\~/g' < rey_cv.tex > tmp
+	mv tmp rey_cv.tex
+
+	pdflatex rey_cv.tex
 	rm full.tex *.log *.aux 
 
 latex_linux:

@@ -2,6 +2,7 @@
 ### Presentations
 
 #### Invited Lectures
+
 1. 2017 Rey, S.J. "Spatial distribution dynamics and regional income inequality." Tod Spieker Colloquium, Department of Geography, University of California, Los Angeles. November.
 1. 2017 Rey, S.J. "New Approaches for Spatial Distribution Dynamics." University of Colorado, Boulder. March.
 1. 2017 Rey, S.J. "Spatial Distribution Dynamics with PySAL." University of Liverpool. March.
@@ -122,7 +123,11 @@
    Colloquium, Department of Geography San Diego State University, December.
 
 #### Conference Participation and Presentations
-1. 2017 Prasad, S.K., D. Agharjarian, M. McDermott, D. Shah, M. Mokbel, S. Puri, S.J. Rey, S. Shekar, Y. Xe, R.R. Vatsavai, F.Wang, Y. Liang, H. Vo, S. Wang. "Parallel processing over spatial-temporal datasets from geo, bio, climate and social science communities: A research roadmap. IEEE BigData Congress. Honolulu, HA, June.
+
+1. 2018 Franklin Rey, S., J. Franklin, S. Rey. "Plastic pollution on island beaches - a teachable moment." 7th International Conference on Environmental Future. Honolulu, HA. April.
+1. 2018 Kang, W. and S.J. Rey. "Smoothed estimators for Markov chains with sparse spatial observations." Association of American Geographers. New Orleans, LA, April. 
+1. 2018 Kang, W. and S.J. Rey. "Assessing performance of global and local indicators of mobility association under spatial autocorrelation." Western Regional Science Association. Pasadena, CA, February. 
+1. 2017 Prasad, S.K., D. Agharjarian, M. McDermott, D. Shah, M. Mokbel, S. Puri, S.J. Rey, S. Shekar, Y. Xe, R.R. Vatsavai, F.Wang, Y. Liang, H. Vo, S. Wang. "Parallel processing over spatial-temporal datasets from geo, bio, climate and social science communities: A research roadmap". IEEE BigData Congress. Honolulu, HA, June.
 1. 2017 Kang, W. and S.J. Rey. "Regional income mobility and spatial dependence." Western Regional Science Association. Santa Fe, NM. February.
 1. 2016 Rey, S.J., W. Kang and L.J. Wolf. "Regional inequality dynamics, stochastic dominance, and spatial dependence." Regional Science Association. Minneapolis, Minnesota. November.
 1. 2016 Janikas, M.V. and S.J. Rey. "Integrating the Python Spatial Analysis
