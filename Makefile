@@ -6,6 +6,15 @@ SSH_PORT=22
 SSH_USER=serge
 SSH_TARGET_DIR=/var/www/sergerey.org/public_html
 
+blog:
+	sed '2d' presentations.md > tmp	
+	cat bh_pres.md tmp > b_presentations.md
+	cp b_presentations.md ~/Dropbox/b/blog/hugo/sites/quickstart/content/presentations.md
+	sed 's/####/## /g' pubs.md > tmp
+	cat bh_pubs.md tmp > b_pubs.md
+	cp b_pubs.md ~/Dropbox/b/blog/hugo/sites/quickstart/content/publications.md
+
+
 plain_html:
 	cat head.md appointments.md pubs.md > p1.md
 	cat p1.md presentations.md grants.md teaching.md > p2.md
@@ -64,7 +73,7 @@ readme:
 	cp full.md readme.md
 	rm full.md
 
-blog:
+blogold:
 	cat pubs.head pubs.md > ~/Dropbox/w/web/sergerey/content/pages/pubs.md
 	cat pubs.head pubs.md > ~/Dropbox/w/web/sjsrey.github.io.pelican/content/pages/pubs.md
 	cat talks.head presentations.md > ~/Dropbox/w/web/sergerey/content/pages/talks.md
