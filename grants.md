@@ -1,5 +1,6 @@
 
 ###Research Grants and Contracts
+- 2018-21 Comparative Regional Inequality Dynamics: Multiscalar and Multinational Perspectives. Principal Investigator. Sponsor: National Science Foundation ($327,513).
 - 2017-20 Neighborhoods in Space-Time Contexts. Principal Investigator. Sponsor: National Science Founation ($319,949).
 - 2017-18 New Methods for Spatial Analysis of Electoral Districts. Doctoral Disseration Research. Principal Investigator. Sponsor: National Science Foundation ($10,915).
 - 2014-18 New Approaches for Spatial Distribution Dynamics.

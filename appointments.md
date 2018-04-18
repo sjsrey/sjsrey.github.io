@@ -19,6 +19,7 @@
 ###Academic Appointments
 - Founding Director, Center for Geospatial Sciences, University of California, Riverside
 - Professor, School of Public Policy, University of California, Riverside
+- Cooperating Faculty Member, Department of Computer Science and Engineering, University of California, Riverside
 - Faculty Research Affiliate Regional Research Institute, West Virginia
   University
 - Affiliate Research Professor Regional Economics Applications
@@ -39,6 +40,9 @@
 - 1994--98 Assistant Professor, Department of Geography, San Diego State University
 
 ###Editorial Appointments
+- 2018-- Editorial board member, Applied Geography
+- 2018-- Editorial board member, Annals Association of American Geographers
+- 2018-- Editorial board member, Geographical Analysis
 - 2014--17 Editor, Geographical Analysis
 - 1999--14 Editor, International Regional Science Review
 - 2014-- Editorial board member, International Journal of Geographical Information Science
@@ -47,14 +51,10 @@
 - 2011-- Editorial board member, Spatial Demography
 - 2008-- Editorial board member, Computers, Environment and Urban Systems
 - 2008-- Editorial board member, Region et Developpement
-- 2007-- Editorial board member, Letters in Spatial and Resource
-     Sciences
-- 1999-10 Editorial board member, Papers in Regional
-  Science
-- 1998 Book review editor, The Professional
-  Geographer
-- 1997-99 Editorial board member, International
-  Regional Science Review
+- 2007-- Editorial board member, Letters in Spatial and Resource Sciences
+- 1999-10 Editorial board member, Papers in Regional Science
+- 1998 Book review editor, The Professional Geographer
+- 1997-99 Editorial board member, International Regional Science Review
 - 1996--08 Editorial board member, Geographical Analysis
 
 ####Themed Issues
