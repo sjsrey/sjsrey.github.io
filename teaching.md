@@ -3,6 +3,7 @@
 
 #### Short and Invited Courses
 
+- Spatial Data Science with PyData (GeoPython 2018, Basel, Switzerland)
 - Spatial Data Analysis with PySal and GeoDaSpace (RSAI 2017, Vancouver, BC)
 - Spatial Data Analysis with PySal and GeoDaSpace (RSAI 2016, Minneapolis, Minnesota)
 - Geographic Data Science with PySAL and the pydata Stack (SciPy 2016, Austin
