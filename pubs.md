@@ -1,20 +1,23 @@
-####Books and Edited Volumes
+#### Books and Edited Volumes
 1. 2014 Anselin, L. and S.J. Rey, Modern Spatial Econometrics in Practice: A Guide to GeoDa, GeoDaSpace and PySAL. GeoDa Press, Chicago.
 1. 2010 Anselin, L. and S.J. Rey (eds.), Perspectives on Spatial Data Analysis. Springer Verlag, Berlin. 
 1. 2004 Anselin, L., R.J.G.M. Florax and S.J. Rey (eds.), Advances in Spatial Econometrics. Methodology, Tools and Applications. Springer Verlag, Berlin.
 1. 2002 Anselin, L. and S.J. Rey (eds.), New Tools for Spatial Data Analysis: Proceedings of a Workshop. Center for Spatially Integrated Social Science, University of California, Santa Barbara (CD-ROM).
 
-####Refereed Journal Articles and Book Chapters
-1. 2018 Kang, W. and S.J. Rey "Conditional and joint tests for spatial effects in discrete Markov chain models of regional income distribution dynamics." Annals of Regional Science. Forthcoming.
-1. 2018 Rey, S.J. "Code as Text: Open Source Lessons for Geospatial Research and Education." In Thill, J-C. and S. Dragicevic (eds.) Geocomputational Analysis and Modeling of Regional Systems. Springer. In Press.
-1. 2018 Smith, R. and S.J. Rey "Spatial Approaches to Measure Subnational Inequality: Implications for Sustainable Development Goals". Development and Policy Review. Forthcoming.
+#### Refereed Journal Articles and Book Chapters
+1. 2018 Rey, S.J., W. Kang, and L. J. Wolf. "Regional Inequality Dynamics, Stochastic Dominance, and Spatial Dependence." Papers in Regional Science. Forthcoming. <https://doi.org/10.1111/pirs.12393>.
+1. 2018 Rey, S.J., E. Knaap, S. Han, L.J. Wolf, and W. Kang. "Spatio-temporal analysis of socioeconomic neighborhoods: The Open Source Longitudinal Neighborhood Analysis Package (OSLNAP)." Proceedings of the 17th Python in Science Conference (SciPy 2018). Pages 121-128. <https://doi.org/10.25080/Majora-4af1f417-012>.
+1. 2018 Rey, S.J. "Bells in space: The spatial dynamics of US interpersonal and interregional income inequality." International Regional Science Review, 41(2) 152-182. <https://doi.org/10.1177/0160017615614899>.
+1. 2018 Kang, W. and S.J. Rey. "Conditional and joint tests for spatial effects in discrete Markov chain models of regional income distribution dynamics." Annals of Regional Science, 61(1): 73-93.  <https://doi.org/10.1007/s00168-017-0859-9>.
+1. 2018 Rey, S.J. "Code as Text: Open Source Lessons for Geospatial Research and Education." In Thill, J-C. and S. Dragicevic (eds.) Geocomputational Analysis and Modeling of Regional Systems. Springer. Pages 7-21.
+1. 2018 Smith, R. and S.J. Rey "Spatial Approaches to Measure Subnational Inequality: Implications for Sustainable Development Goals". Development and Policy Review. Forthcoming. <https://doi.org/10.1111/dpr.12363>.
 1. 2017 Clark, S.D. and S.J. Rey.  "Temporal dynamics in local vehicle ownership in Great Britan." Journal of Transport Geography, 62: 30-37.
-1. 2017 Fan, C., S.W. Myint, S.J. Rey and W. Li. "Time series anaysis of urban dynamics using sequential Landsat imagery and spatial statistical modeling." International Journal of Applied Earth Observation and Geoinformation. Forthcoming.
-1. 2017 Rey, S.J. "Python for GIS." In Wilson, J. (ed.) Geographic Information Science & Technology Body of Knowledge. University Consortium for Geographic Information Science. doi:10.22224/gistbok/2017.3.4.
+1. 2017 Fan, C., S.W. Myint, S.J. Rey and W. Li. "Time series anaysis of urban dynamics using sequential Landsat imagery and spatial statistical modeling." International Journal of Applied Earth Observation and Geoinformation, 58:12-25. <https://doi.org/10.1016/j.jag.2017.01.009>.
+1. 2017 Rey, S.J. "Python for GIS." In Wilson, J. (ed.) Geographic Information Science & Technology Body of Knowledge. University Consortium for Geographic Information Science. <doi:10.22224/gistbok/2017.3.4>.
 1. 2017 Arribas-Bel, D., T. de Graaff and S.J. Rey. "Looking at John Snow's cholera map from the XXIst century: a practical primer on reproducibility and open science. In R.W. Jackson and P. Schaeffer (eds.) Regional Research Fontiers. Springer. Page 283-306.
 1. 2017 Jackson, R.,  S.J. Rey and P. Jarosi. "Object orientation, open regional science, and cumulative knowledge building." In R.W. Jackson and P. Schaeffer (eds.) Regional Research Fontiers. Springer. Pages 259-282.
 1. 2017 Laura, J. and S.J. Rey "Spatial data analytics on heterogeneous multi- and many-core parallel architectures." In Shekhar, S.  and H. Xiong (eds.) Encyclopedia of GIS. Springer. Pages 1972-1981.
-1. 2016 Fan, C., S.J. Rey, and S. Myint. "Spatially filtered ridge regression (SFRR): A regression framework to understanding impacts of land cover patterns on urban climate." Transacitions in GIS. DOI: 10.1111/tgis.12240.
+1. 2016 Fan, C., S.J. Rey, and S. Myint. "Spatially filtered ridge regression (SFRR): A regression framework to understanding impacts of land cover patterns on urban climate." Transacitions in GIS. <DOI: 10.1111/tgis.12240>.
 1. 2016 Franklin, J. and S.J. Rey. "Heterogeneous tree recruitment folling disturbance in insular tropical forest, Kingdom of Tonga." Journal of Tropical Ecology, 32(6): 536-542.
 1. 2016 Hong, I., A.T. Murray and S.J. Rey. "Obstacle-avoiding shortest path derivation in a multicore computing environment." Computers, Environment and Urban Systems, 55: 1-10.
 1. 2016 Kleinschmidt, S., A.T. Murray, S.J. Rey, L. Anselin and T. Grubesic. "Spatial uncertainty in cluster detection." Spatial Information Research, 24(3): 181-189.
@@ -22,7 +25,6 @@
 1. 2016 Rey, S.J., W. Kang, and L.J. Wolf. "The properties of tests for spatial effects in discrete Markov chain models of regional income distribution dynamics." Journal of Geographical Systems, 18(4): 377-398.
 1. 2016 Rey, S.J., P. Stephens, and J. Laura.  "An evaluation of sampling and full enumeration strategies for Fisher-Jenks classification in big data settings." Transactions in GIS, DOI: 10.1111/tgis.12236.
 1. 2016 Reyna, J., M. Chester, and S.J. Rey. "Defining geographical boundaries with social and technical variables to improve urban energy assessments." Energy, 112(1): 742-754.
-1. 2015 Rey, S.J. "Bells in space: The spatial dynamics of US interpersonal and interregional income inequality." International Regional Science Review. DOI: 10.1177/0160017615614899.
 1. 2015 Laura, J., W. Li,  S.J. Rey and L. Anselin. "Parallelization of a regionalization heuristic in distributed computing platforms - A case study of parallel-p-compact-regions problem." International Journal of Geographical Information Science, 29: 536-555.
 1. 2015 Rey, S.J.,  L. Anselin, X. Li, R. Pahle, J. Laura, W.  Li, J. Koshinsky. "Open Geospatial Analytics with PySAL." International Journal of Geo-Information, 4: 815-836.
 1. 2015 Rey, S.J. and M.L. Sastre-Gutierrez. "Comparative spatial inequality dynamics: The case of Mexico and the United States." Applied Geography, 61: 70-80. 
@@ -172,7 +174,7 @@ Region et Developpement, 33: 107-134.
   Economic Growth in the United States: 1969-2000."Region et
   Developpement, 27: 13-34. 
 1. 2007 Gutierrez, M. and S. J. Rey "Spatial income mobility in
-  Mexico." Revista Latinoamericana de Economía. 
+  Mexico." Revista Latinoamericana de Economia. 
 1. 2007 Rey, S.J. and L. Anselin "PySAL a Python library for spatial analytical
 	methods." The Review of Regional Studies, 37: 5-27. 
 1. 2007 Tague, C., M. Farrell, G. Grant, S. Lewis and S.J. Rey "Hydrogeologic
@@ -308,6 +310,12 @@ Region et Developpement, 33: 107-134.
 1. 1997 Anselin, L. and S.J. Rey.  "Introduction to the special issue on
 	spatial econometrics." International Regional Science Review
 	20: 1-7.
+1. 1996 Clement, N. and S.J. Rey, "The San Diego-Tijuana Region."
+	Transnational Regional Economic Development - North America,
+	Proceedings, 15-19.
+1. 1996 Frank, B., R. Wright, and S.J. Rey, "Linking Preference Analysis
+	Techniques and GIS for Fire Fuel Management." GIS/LIS 96' Proceedings,
+	1124-1140.
 1. 1995 Florax, R.J.G.M. and S. Rey. "The impact of misspecified spatial
 	interaction structure in regression models." In In L.  Anselin and
 	R.J.G.M. Florax (eds.) New Directions in Spatial Analysis.
@@ -323,7 +331,7 @@ Region et Developpement, 33: 107-134.
 	integrated multiregional model for a system of small regions."
 	Sistemi Urbani 2: 177-201.
 
-####Technical Reports
+#### Technical Reports
 1. 2010 Rey, S.J. and L. Anselin. Spatial Linkages and Urban Economic Development.
    Economic Development Administration, U.S. Department of Commerce.
 1. 2005 Rey, S.J., J.C. Duque, O. Smirnov, Y. Kim, and P. Stephens.
@@ -395,10 +403,3 @@ Region et Developpement, 33: 107-134.
 	University of California Santa Barbara on the Region: An Input-Output
 	Analysis." Interim Report to UCSB. 
 
-#### Proceedings
-1. 1996 Clement, N. and S.J. Rey, "The San Diego-Tijuana Region."
-	Transnational Regional Economic Development - North America,
-	Proceedings, 15-19.
-1. 1996 Frank, B., R. Wright, and S.J. Rey, "Linking Preference Analysis
-	Techniques and GIS for Fire Fuel Management." GIS/LIS 96' Proceedings,
-	1124-1140.

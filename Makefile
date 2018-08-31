@@ -9,10 +9,13 @@ SSH_TARGET_DIR=/var/www/sergerey.org/public_html
 blog:
 	sed '2d' presentations.md > tmp	
 	cat bh_pres.md tmp > b_presentations.md
-	cp b_presentations.md ~/Dropbox/b/blog/hugo/sites/quickstart/content/presentations.md
+	cp b_presentations.md ~/Dropbox/b/blog/hugo/sites/sergerey.org/content/presentations.md
 	sed 's/####/## /g' pubs.md > tmp
 	cat bh_pubs.md tmp > b_pubs.md
-	cp b_pubs.md ~/Dropbox/b/blog/hugo/sites/quickstart/content/publications.md
+	cp b_pubs.md ~/Dropbox/b/blog/hugo/sites/sergerey.org/content/publications.md
+	cat bh_courses.md teaching.md > b_courses.md
+	cp b_courses.md ~/Dropbox/b/blog/hugo/sites/sergerey.org/content/courses.md
+
 
 
 plain_html:
@@ -33,7 +36,7 @@ latex:
 	cat newhead.tex full.tex newfooter.tex > rey_cv.tex
 	sed 's/\\textasciitilde{}/\\~/g' < rey_cv.tex > tmp
 	mv tmp rey_cv.tex
-	cp ~/Dropbox/v/vitae/vitae/rey_cv.pdf ~/Dropbox/b/blog/hugo/sites/quickstart/static/.
+	cp ~/Dropbox/v/vitae/vitae/rey_cv.pdf ~/Dropbox/b/blog/hugo/sites/sergerey.org/static/.
 	pdflatex rey_cv.tex
 	rm full.tex *.log *.aux 
 

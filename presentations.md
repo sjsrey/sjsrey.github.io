@@ -2,7 +2,7 @@
 ### Presentations
 
 #### Invited Lectures
-
+1. 2018 Rey, S.J. "PySAL: The first ten years." Spatial Economics Analysis Plenary Keynote Lecture. 58th Congress of the European Regional Science Association. Cork, Ireland. August.
 1. 2017 Rey, S.J. "Spatial distribution dynamics and regional income inequality." Tod Spieker Colloquium, Department of Geography, University of California, Los Angeles. November.
 1. 2017 Rey, S.J. "New Approaches for Spatial Distribution Dynamics." University of Colorado, Boulder. March.
 1. 2017 Rey, S.J. "Spatial Distribution Dynamics with PySAL." University of Liverpool. March.
@@ -124,6 +124,7 @@
 
 #### Conference Participation and Presentations
 
+1. 2018 Rey, S.J., E. Knaap, L.J. Wolf, S. Han, and W. Kang. "Spatio-temporal analysis of socioeconomic neighborhoods." Scientific Computing with Python. Austin, Tx. July.
 1. 2018 Franklin Rey, S., J. Franklin, S. Rey. "Plastic pollution on island beaches - a teachable moment." 7th International Conference on Environmental Future. Honolulu, HA. April.
 1. 2018 Kang, W. and S.J. Rey. "Smoothed estimators for Markov chains with sparse spatial observations." Association of American Geographers. New Orleans, LA, April. 
 1. 2018 Kang, W. and S.J. Rey. "Assessing performance of global and local indicators of mobility association under spatial autocorrelation." Western Regional Science Association. Pasadena, CA, February. 

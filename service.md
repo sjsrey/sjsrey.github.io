@@ -1,5 +1,5 @@
 
-###Service to University and Community
+### Service to University and Community
 #### Department/School
 - 2016 Coordinator, BS in GIS 
 - 2015 Member, Personnel Comittee
@@ -38,7 +38,7 @@
 - 1995 Member, Hiring Committee
 - 1994 Chair, Speakers and Public Relations Committee
 
-####College
+#### College
 - 2009- Member, Academic Standards Committee
 - 2004 Member, Tenure and Promotion Committee
 - 2003 Member, Tenure and Promotion Committee
@@ -46,7 +46,7 @@
 - 1998 Member, Academic Planning Committee
 - 1994 Coordinator, California State University Student Research Conference
 
-####University
+#### University
 - 2006-08 Member, General Education Task Force
 - 2005 Member, Tenure and Promotion Committee, Library
 - 2003 Academic Senate
@@ -55,15 +55,15 @@
   Higher Education.
 - 1996 Co-Principal Investigator: SDSU Economic Impact Report.
 
-####Community
+#### Community
 - 1998 Technical Advisory Panel. Series 9 Demographic and
   Economic Forecasts. San Diego Association of Governments.
 - 1998 Technical Advisory Panel. Evaluating Regional
   Prosperity. San Diego Association of Governments.
 
-####Profession
-- 2017 Meeting Co-Chair, Scientific Computing with Python (SciPy)
-   Meeting
+#### Profession
+- 2018 Meeting Co-Chair, Scientific Computing with Python (SciPy) Meeting
+- 2017 Meeting Co-Chair, Scientific Computing with Python (SciPy) Meeting
 - 2016 Program Co-chair, Scientific Computing with Python (SciPy)
    Meeting
 - 2015 Program Co-chair, Scientific Computing with Python (SciPy)
@@ -95,7 +95,7 @@
   Competition.
 - 1996-- Proposal reviewer, National Science Foundation
 
-####Journal Referee (not including editorial appointments) 
+#### Journal Referee (not including editorial appointments) 
 - Annals of Regional Science
 - Economic Systems Research
 - Environment and Planning A
@@ -114,7 +114,7 @@
 - Regional Studies
 - Review of Regional Studies
 
-###Professional Associations
+### Professional Associations
 - Association of American Geographers
 - Regional Science Association International
 - Western Regional Science Association 

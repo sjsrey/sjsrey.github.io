@@ -3,11 +3,12 @@
 
 #### Short and Invited Courses
 
+- Introduction to Geospatial Data Analysis with Python (SciPy 2018, Austin, Texas)
+- Geospatial Data Analysis with Python (GradQuant UCR May 2018)
 - Spatial Data Science with PyData (GeoPython 2018, Basel, Switzerland)
 - Spatial Data Analysis with PySal and GeoDaSpace (RSAI 2017, Vancouver, BC)
 - Spatial Data Analysis with PySal and GeoDaSpace (RSAI 2016, Minneapolis, Minnesota)
-- Geographic Data Science with PySAL and the pydata Stack (SciPy 2016, Austin
-  Texas)
+- Geographic Data Science with PySAL and the pydata Stack (SciPy 2016, Austin, Texas)
 - Spatial Data Science with PySAL and PyData (UCGIS 2016, Scottsdale, Arizona)
 - Spatial Data Analysis with PySal and GeoDaSpace (RSAI 2015, Portland, Oregon)
 - Exploratory Spatial Data Analysis with PySAL (AERUS 2015, Purdue University)
@@ -53,7 +54,9 @@
 
 #### Post Doctoral Positions
 
+- 2018- Wei Kang.* Spatiotemporal Analytics
 - 2018- Su Han.* Neighborhoods in Space-Time Contexts
+- 2018-  Wei Kang.* Neighborhoods in Space-Time Contexts
 - 2018- Elijah Knaap.* Spatial Distribution Dynamics
 - 2009 Myrna L. Sastre Gutierrez.* Regional Dynamics,
   Convergence, and Space in Mexico
@@ -64,12 +67,11 @@
 
 #### Doctoral In Progress
 
-- Wei Kang.* Arizona State University.
 - Joanna Merson. Arizona State University.
 - Hu Shao.* Arizona State University
 
 #### Doctoral Completed
-
+- 2018 Wei Kang.** Arizona State University.
 - 2017 Taylor Oshan. Arizona State University
 - 2017 Levi Wolf.* Arizona State University.
 - 2017 Janet Reyna. Arizona State University.

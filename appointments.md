@@ -1,10 +1,13 @@
 
-###Education
+### Education
+
 - 1994 Ph.D. Geography, University of California, Santa Barbara. 
 - 1988 M.A. Geography, University of California, Santa Barbara.
 - 1985 B.S. Environmental Science, The Richard Stockton College of New Jersey.
   
-###Honors and Awards
+### Honors and Awards
+
+- 2017 David Boyce Award for Service to Regional Science. North American Regional Science Council.
 - 2016 Elected Fellow, Regional Science Association International
 - 2016 Research Award, University Consortium for Geographic Information Science
 - 2015 Outstanding Service Award, Spatial Analysis and Modeling Specialty Group, Association of American Geographers.
@@ -16,7 +19,8 @@
   Award. North American Regional Science Council.
 
 
-###Academic Appointments
+### Academic Appointments
+
 - Founding Director, Center for Geospatial Sciences, University of California, Riverside
 - Professor, School of Public Policy, University of California, Riverside
 - Cooperating Faculty Member, Department of Computer Science and Engineering, University of California, Riverside
@@ -27,7 +31,8 @@
 - Adjunct Professor Department of Geography, San Diego State
   University
 
-####Prior Academic Appointments
+#### Prior Academic Appointments
+
 - 2008-17 Professor, School of Geographical Sciences and Urban Planning, Arizona State University
 - 2007-08 Chair, Department of Geography, San Diego State
 - 2006-08 Co-director, Center For Earth Systems Analysis Research (CESAR), Department of Geography, San Diego State University
@@ -39,7 +44,8 @@
 - 1994--08 SDSU/UCSB Geography Ph.D. Faculty member. 
 - 1994--98 Assistant Professor, Department of Geography, San Diego State University
 
-###Editorial Appointments
+### Editorial Appointments
+
 - 2018-- Editorial board member, Applied Geography
 - 2018-- Editorial board member, Annals Association of American Geographers
 - 2018-- Editorial board member, Geographical Analysis
@@ -57,7 +63,8 @@
 - 1997-99 Editorial board member, International Regional Science Review
 - 1996--08 Editorial board member, Geographical Analysis
 
-####Themed Issues
+#### Themed Issues
+
 - 2013 Co-editor, "Spatial data infrastructures, cyberinfrastructure,
 and e-science for GIScience." International Journal of
 Geo-Information.
