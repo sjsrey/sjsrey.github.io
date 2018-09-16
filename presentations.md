@@ -2,7 +2,7 @@
 ### Presentations
 
 #### Invited Lectures
-1. 2018 Rey, S.J. "PySAL: The first ten years." Spatial Economics Analysis Plenary Keynote Lecture. 58th Congress of the European Regional Science Association. Cork, Ireland. August.
+1. 2018 Rey, S.J. "PySAL: The first ten years." Spatial Economic Analysis Plenary Keynote Lecture. 58th Congress of the European Regional Science Association. Cork, Ireland. August.
 1. 2017 Rey, S.J. "Spatial distribution dynamics and regional income inequality." Tod Spieker Colloquium, Department of Geography, University of California, Los Angeles. November.
 1. 2017 Rey, S.J. "New Approaches for Spatial Distribution Dynamics." University of Colorado, Boulder. March.
 1. 2017 Rey, S.J. "Spatial Distribution Dynamics with PySAL." University of Liverpool. March.
