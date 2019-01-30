@@ -5,6 +5,7 @@
 1. 2002 Anselin, L. and S.J. Rey (eds.), New Tools for Spatial Data Analysis: Proceedings of a Workshop. Center for Spatially Integrated Social Science, University of California, Santa Barbara (CD-ROM).
 
 #### Refereed Journal Articles and Book Chapters
+1. 2019 Kang, W. and S.J. Rey. "Inference for Income Mobility Measures in the Presence of Spatial Dependence." International Regional Science Review. Forthcoming.
 1. 2018 Rey, S.J., W. Kang, and L. J. Wolf. "Regional Inequality Dynamics, Stochastic Dominance, and Spatial Dependence." Papers in Regional Science. Forthcoming. <https://doi.org/10.1111/pirs.12393>.
 1. 2018 Rey, S.J., E. Knaap, S. Han, L.J. Wolf, and W. Kang. "Spatio-temporal analysis of socioeconomic neighborhoods: The Open Source Longitudinal Neighborhood Analysis Package (OSLNAP)." Proceedings of the 17th Python in Science Conference (SciPy 2018). Pages 121-128. <https://doi.org/10.25080/Majora-4af1f417-012>.
 1. 2018 Rey, S.J. "Bells in space: The spatial dynamics of US interpersonal and interregional income inequality." International Regional Science Review, 41(2) 152-182. <https://doi.org/10.1177/0160017615614899>.
