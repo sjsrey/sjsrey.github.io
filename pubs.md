@@ -5,7 +5,7 @@
 1. 2002 Anselin, L. and S.J. Rey (eds.), New Tools for Spatial Data Analysis: Proceedings of a Workshop. Center for Spatially Integrated Social Science, University of California, Santa Barbara (CD-ROM).
 
 #### Refereed Journal Articles and Book Chapters
-1. 2019 Kang, W. and S.J. Rey. "Inference for Income Mobility Measures in the Presence of Spatial Dependence." International Regional Science Review. Forthcoming.
+1. 2019 Kang, W. and S.J. Rey. "Inference for income mobility measures in the presence of spatial dependence." International Regional Science Review. Forthcoming.
 1. 2019 Rey, S.J. "PySAL: The first 10 years." Spatial Economic Analysis. Forthcoming.
 1. 2019 Rey, S.J. "Geographical Analysis: Reflections of a recovering editor." Geographical Analysis. Forthcoming.
 1. 2018 Almasluikh, A., A. Magdy, and S. J. Rey. “Spatio-temporal analysis of market semantics over large public geosocial media data.” Journal of Location Based Services. Forthcoming.
