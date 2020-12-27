@@ -57,7 +57,6 @@ latex_linux:
 
 
 doc: 
-	make html
 	pandoc full.md -o rey_cv.docx
 	rm full.md
 

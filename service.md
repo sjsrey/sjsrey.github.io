@@ -1,6 +1,8 @@
 
 ### Service to University and Community
 #### Department/School
+- 2018- Chair, Spatial Analysis Minor Committee
+- 2018- Member, Graduate Commitee
 - 2016 Coordinator, BS in GIS 
 - 2015 Member, Personnel Comittee
 - 2015 Coordinator, BS in GIS 
@@ -47,6 +49,7 @@
 - 1994 Coordinator, California State University Student Research Conference
 
 #### University
+- 2019- Member, Senate Committee on Research
 - 2006-08 Member, General Education Task Force
 - 2005 Member, Tenure and Promotion Committee, Library
 - 2003 Academic Senate
@@ -62,6 +65,7 @@
   Prosperity. San Diego Association of Governments.
 
 #### Profession
+- 2019 Meeting Co-Chair, Scientific Computing with Python (SciPy) Meeting
 - 2018 Meeting Co-Chair, Scientific Computing with Python (SciPy) Meeting
 - 2017 Meeting Co-Chair, Scientific Computing with Python (SciPy) Meeting
 - 2016 Program Co-chair, Scientific Computing with Python (SciPy)

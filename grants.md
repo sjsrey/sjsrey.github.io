@@ -1,6 +1,11 @@
 
 ### Research Grants and Contracts
+- 2021-23 Encoding Geography - Scaling up an RPP to achieve inclusive geocomputational education. Co-Principal Investigator. Sponsor: National Science Foundation ($400,856).
+- 2020-25 Colorado Adoption/Twin Study of Lifespan behavioral development & cognitive aging (CATSLife2). Co-Investigator. Sponsor: National Institute On Aging  ($11,308,000). 
+- 2018-21 RIDIR: Scalable Geospatial Analytics for Social Science Research. Principal Investigator. Sponsor: National Science Foundation ($1,000,000).
 - 2018-21 Comparative Regional Inequality Dynamics: Multiscalar and Multinational Perspectives. Principal Investigator. Sponsor: National Science Foundation ($327,513).
+- 2018-20 Encoding Geography: Building Capacity for Inclusive Geo-Computational Thinking with Geospatial Technologies. Co-Principal Investigator. Sponsor: National Science Foundation ($299,989)
+- 2018-19 Scalable Geospatial Analysis. Principal Investigator. Sponsor: Climate Corporation  ($29,226).
 - 2017-20 Neighborhoods in Space-Time Contexts. Principal Investigator. Sponsor: National Science Founation ($319,949).
 - 2017-18 New Methods for Spatial Analysis of Electoral Districts. Doctoral Disseration Research. Principal Investigator. Sponsor: National Science Foundation ($10,915).
 - 2014-18 New Approaches for Spatial Distribution Dynamics.
