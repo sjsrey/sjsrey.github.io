@@ -1,5 +1,5 @@
 ---
-title: "Courses"
+title: "Courses and Advising"
 description: ""
 slug: "courses"
 keywords: ""
