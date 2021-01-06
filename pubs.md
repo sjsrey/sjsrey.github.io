@@ -5,6 +5,8 @@
 1. 2002 Anselin, L. and S.J. Rey (eds.), New Tools for Spatial Data Analysis: Proceedings of a Workshop. Center for Spatially Integrated Social Science, University of California, Santa Barbara (CD-ROM).
 
 #### Refereed Journal Articles and Book Chapters
+1. 2021 Reades, J. and S.J. Rey. "Geographical Python Teaching Resources:
+   GeoPyTeR". Journal of Geographical Systems. Accepted 2021-01-06.
 1. 2021 Rey, S.J., L. Anselin, P. Amaral, D. Arribas-Bel, R.C. Cortes, J.D.
    Gaboardi, W. Kang, E. Knaap, Z. Li, S. Lumnitz, T. M. Oshan, H. Shao, L.J. Wolf. "The PySAL ecosystem: philosophy and implementation."
    Geographical Analysis. Accepted 2021-01-04.
