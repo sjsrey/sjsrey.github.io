@@ -46,9 +46,9 @@
 
 ### Editorial Appointments
 
-- 2018-- Editorial board member, Applied Geography
 - 2018-- Editorial board member, Annals Association of American Geographers
 - 2018-- Editorial board member, Geographical Analysis
+- 2018--20 Editorial board member, Applied Geography
 - 2014--17 Editor, Geographical Analysis
 - 1999--14 Editor, International Regional Science Review
 - 2014-- Editorial board member, International Journal of Geographical Information Science
