@@ -1,0 +1,14 @@
+---
+layout: archive
+title: "CV"
+permalink: /cv/
+author_profile: true
+redirect_from:
+  - /resume
+---
+
+[Full CV (pdf)](/files/rey_cv.pdf)
+
+
+{% include base_path %}
+

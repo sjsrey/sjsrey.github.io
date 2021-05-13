@@ -1,5 +1,7 @@
 
 ### Research Grants and Contracts
+- 2021-2023 Neighborhoods and Education. The Bill and Melinda Gates Foundation.
+  Principal Investigator ($534,000).
 - 2021-23 Encoding Geography - Scaling up an RPP to achieve inclusive geocomputational education. Co-Principal Investigator. Sponsor: National Science Foundation ($400,856).
 - 2020-25 Colorado Adoption/Twin Study of Lifespan behavioral development & cognitive aging (CATSLife2). Co-Investigator. Sponsor: National Institute On Aging  ($11,308,000). 
 - 2018-21 RIDIR: Scalable Geospatial Analytics for Social Science Research. Principal Investigator. Sponsor: National Science Foundation ($1,000,000).

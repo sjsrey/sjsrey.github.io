@@ -54,7 +54,7 @@
 - 2014-- Editorial board member, International Journal of Geographical Information Science
 - 2014-- Editorial board member, Regional Studies, Regional Science
 - 2013--14 Editorial board member, Geographical Analysis
-- 2011-- Editorial board member, Spatial Demography
+- 2011--20 Editorial board member, Spatial Demography
 - 2008-- Editorial board member, Computers, Environment and Urban Systems
 - 2008-- Editorial board member, Region et Developpement
 - 2007-- Editorial board member, Letters in Spatial and Resource Sciences

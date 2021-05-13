@@ -142,6 +142,8 @@ draft: false
 
 #### Conference Participation and Presentations
 
+1. 2021 Rey, S.J. and E. Knaap "Comparative spatial segregation analytics." Western Regional Science Association, On-line. February.
+1. 2021 Rey, S.J. and E. Knaap "The legacy of redlining: A spatial dynamics perspective." Western Regional Science Association, On-line. February.
 1. 2019 Kang, W. and S.J. Rey ``A new optimal matching approach to uncovering neighborhood sequencing structure.'' Regional Science Association. Minneapolis, Pittsburgh. November.
 1. 2019 Cortes, R.X. and S.J. Rey. "Building an open-source framework for non-Spatial and Spatial Segregation measures." American  Association of Geographers. Washington, D.C., April.
 1. 2019 Han, S., S.J. Rey, E. Knaap, W. Kang, and L.J. Wolf. "Adaptive Choropleth Mapper: A web-based tool for synchronous exploration of multiple variables at multiple spatial scales."  American  Association of Geographers. Washington, D.C., April.

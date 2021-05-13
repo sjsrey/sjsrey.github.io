@@ -6,7 +6,7 @@ SSH_PORT=22
 SSH_USER=serge
 SSH_TARGET_DIR=/var/www/sergerey.org/public_html
 
-blog:
+blogold:
 	sed '2d' presentations.md > tmp	
 	cat bh_pres.md tmp > b_presentations.md
 	cp b_presentations.md ~/Dropbox/b/blog/hugo/sites/sergerey.org/content/presentations.md
@@ -15,6 +15,19 @@ blog:
 	cp b_pubs.md ~/Dropbox/b/blog/hugo/sites/sergerey.org/content/publications.md
 	cat bh_courses.md teaching.md > b_courses.md
 	cp b_courses.md ~/Dropbox/b/blog/hugo/sites/sergerey.org/content/courses.md
+
+
+blog:
+	cat appointments.md pubs.md > p1.md
+	cat p1.md presentations.md grants.md teaching.md > p2.md
+	cat p2.md service.md > full.md
+	rm p1.md p2.md
+	cat cv.head full.md > cv.md
+	cp cv.md ~/Dropbox/w/web/sjsrey.github.io/_pages/.
+	cp rey_cv.pdf ~/Dropbox/w/web/sjsrey.github.io/files/.
+	cat pubs.head pubs.md > ~/Dropbox/w/web/sjsrey.github.io/_pages/publications.md
+	cat talks.head presentations.md > ~/Dropbox/w/web/sjsrey.github.io/_pages/talks.md
+	cat teaching.head teaching.md > ~/Dropbox/w/web/sjsrey.github.io/_pages/teaching.md
 
 
 
@@ -36,7 +49,7 @@ latex:
 	cat newhead.tex full.tex newfooter.tex > rey_cv.tex
 	sed 's/\\textasciitilde{}/\\~/g' < rey_cv.tex > tmp
 	mv tmp rey_cv.tex
-	cp ~/Dropbox/v/vitae/vitae/rey_cv.pdf ~/Dropbox/b/blog/hugo/sites/sergerey.org/static/.
+	cp ~/Dropbox/v/vitae/vitae/rey_cv.pdf   ~/Dropbox/w/web/sjsrey.github.io/files/.  
 	pdflatex rey_cv.tex
 	rm full.tex *.log *.aux 
 

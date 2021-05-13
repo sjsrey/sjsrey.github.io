@@ -1,5 +1,5 @@
 ---
-title: "Courses and Advising"
+title: "Courses"
 description: ""
 slug: "courses"
 keywords: ""
@@ -14,11 +14,11 @@ draft: false
 ### Courses Taught
 
 #### Short and Invited Courses
-- Spatial Data Analysis with PySAL (SciPy India, December)
-- Spatial Data Science  with PySAL (NARSC 2020, San Diego, November)
-- Spatial Data Science  with PySAL (SpatialAPI 2020, Seattle, October)
-- Spatial Data Science  with PySAL (SciPy 2020, Austin, Texas, July)
-- Spatial Data Science  with PySAL (RSAI 2019, Pittsburgh, PA, November)
+- Spatial Data Analysis with PySAL (SciPy India 2020, December)
+- Spatial Data Science with PySAL (NARSC 2020, San Diego, November)
+- Spatial Data Science with PySAL (SpatialAPI 2020, Seattle, October)
+- Spatial Data Science with PySAL (SciPy 2020, Austin, Texas, July)
+- Spatial Data Science with PySAL (RSAI 2019, Pittsburgh, PA, November)
 - Geospatial Data Science with PySAL (Geocomputation 2019, Queenstown, New Zealand, September) 
 - Intermediate Geographical Data Science (SciPy 2019, Austin, Texas, July)
 - Geospatial Data Science with PySAL (FOSS4G 2019, San Diego, CA, April) 
