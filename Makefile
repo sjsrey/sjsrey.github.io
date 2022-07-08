@@ -9,12 +9,12 @@ SSH_TARGET_DIR=/var/www/sergerey.org/public_html
 blogold:
 	sed '2d' presentations.md > tmp	
 	cat bh_pres.md tmp > b_presentations.md
-	cp b_presentations.md ~/Dropbox/b/blog/hugo/sites/sergerey.org/content/presentations.md
+	cp b_presentations.md ~/Documents/b/blog/hugo/sites/sergerey.org/content/presentations.md
 	sed 's/####/## /g' pubs.md > tmp
 	cat bh_pubs.md tmp > b_pubs.md
-	cp b_pubs.md ~/Dropbox/b/blog/hugo/sites/sergerey.org/content/publications.md
+	cp b_pubs.md ~/Documents/b/blog/hugo/sites/sergerey.org/content/publications.md
 	cat bh_courses.md teaching.md > b_courses.md
-	cp b_courses.md ~/Dropbox/b/blog/hugo/sites/sergerey.org/content/courses.md
+	cp b_courses.md ~/Documents/b/blog/hugo/sites/sergerey.org/content/courses.md
 
 
 blog:
@@ -23,11 +23,11 @@ blog:
 	cat p2.md service.md > full.md
 	rm p1.md p2.md
 	cat cv.head full.md > cv.md
-	cp cv.md ~/Dropbox/w/web/sjsrey.github.io/_pages/.
-	cp rey_cv.pdf ~/Dropbox/w/web/sjsrey.github.io/files/.
-	cat pubs.head pubs.md > ~/Dropbox/w/web/sjsrey.github.io/_pages/publications.md
-	cat talks.head presentations.md > ~/Dropbox/w/web/sjsrey.github.io/_pages/talks.md
-	cat teaching.head teaching.md > ~/Dropbox/w/web/sjsrey.github.io/_pages/teaching.md
+	cp cv.md ~/Documents/w/web/sjsrey.github.io/_pages/.
+	cp rey_cv.pdf ~/Documents/w/web/sjsrey.github.io/files/.
+	cat pubs.head pubs.md > ~/Documents/w/web/sjsrey.github.io/_pages/publications.md
+	cat talks.head presentations.md > ~/Documents/w/web/sjsrey.github.io/_pages/talks.md
+	cat teaching.head teaching.md > ~/Documents/w/web/sjsrey.github.io/_pages/teaching.md
 
 
 
@@ -49,7 +49,7 @@ latex:
 	cat newhead.tex full.tex newfooter.tex > rey_cv.tex
 	sed 's/\\textasciitilde{}/\\~/g' < rey_cv.tex > tmp
 	mv tmp rey_cv.tex
-	cp ~/Dropbox/v/vitae/vitae/rey_cv.pdf   ~/Dropbox/w/web/sjsrey.github.io/files/.  
+	cp ~/Documents/v/vitae/vitae/rey_cv.pdf   ~/Documents/w/web/sjsrey.github.io/files/.  
 	pdflatex rey_cv.tex
 	rm full.tex *.log *.aux 
 
@@ -66,7 +66,7 @@ latex_linux:
 	mv tmp rey_cv.tex
 	pdflatex rey_cv.tex
 	rm full.tex *.log *.aux 
-	scp ~/Dropbox/l/lima/paper/final.pdf serge@198.199.100.84:/var/www/sergerey.org/public_html/papers/lima16.pdf
+	scp ~/Documents/l/lima/paper/final.pdf serge@198.199.100.84:/var/www/sergerey.org/public_html/papers/lima16.pdf
 
 
 doc: 
@@ -79,9 +79,9 @@ readme:
 	rm full.md
 
 blogold:
-	cat pubs.head pubs.md > ~/Dropbox/w/web/sergerey/content/pages/pubs.md
-	cat pubs.head pubs.md > ~/Dropbox/w/web/sjsrey.github.io.pelican/content/pages/pubs.md
-	cat talks.head presentations.md > ~/Dropbox/w/web/sergerey/content/pages/talks.md
+	cat pubs.head pubs.md > ~/Documents/w/web/sergerey/content/pages/pubs.md
+	cat pubs.head pubs.md > ~/Documents/w/web/sjsrey.github.io.pelican/content/pages/pubs.md
+	cat talks.head presentations.md > ~/Documents/w/web/sergerey/content/pages/talks.md
 
 upload:
 	scp -P $(SSH_PORT) rey_cv.html  $(SSH_USER)@$(SSH_HOST):$(SSH_TARGET_DIR)/index.html
@@ -111,7 +111,7 @@ CLOUDFILES_USERNAME=my_rackspace_username
 CLOUDFILES_API_KEY=my_rackspace_api_key
 CLOUDFILES_CONTAINER=my_cloudfiles_container
 
-DROPBOX_DIR=~/Dropbox/Public/
+DROPBOX_DIR=~/Documents/Public/
 
 GITHUB_PAGES_BRANCH=gh-pages
 
@@ -133,7 +133,7 @@ help:
 	@echo '   make stopserver		  stop local server		  '
 	@echo '   make ssh_upload		  upload the web site via SSH	'
 	@echo '   make rsync_upload		upload the web site via rsync+ssh  '
-	@echo '   make dropbox_upload	      upload the web site via Dropbox    '
+	@echo '   make dropbox_upload	      upload the web site via Documents    '
 	@echo '   make ftp_upload		  upload the web site via FTP	'
 	@echo '   make s3_upload		   upload the web site via S3	 '
 	@echo '   make cf_upload		   upload the web site via Cloud Files'
@@ -179,8 +179,8 @@ ssh_upload: publish
 
 rsync_upload: publish
 	rm -r $(OUTPUTDIR)/drafts
-	cp ~/Dropbox/v/vitae/vitae/rey_cv.pdf $(OUTPUTDIR)/.
-	scp ~/Dropbox/l/lima/paper/final.pdf $(INPUTDIR)/pdfs/lima16.pdf
+	cp ~/Documents/v/vitae/vitae/rey_cv.pdf $(OUTPUTDIR)/.
+	scp ~/Documents/l/lima/paper/final.pdf $(INPUTDIR)/pdfs/lima16.pdf
 	rsync -e "ssh -p $(SSH_PORT)" -P -rvzc --delete $(OUTPUTDIR)/ $(SSH_USER)@$(SSH_HOST):$(SSH_TARGET_DIR) --cvs-exclude
 
 

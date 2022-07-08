@@ -2,6 +2,7 @@
 ### Courses Taught
 
 #### Short and Invited Courses
+- Spatial Inequality Analytics with PySAL (IALE 2022, April)
 - Spatial Data Analysis with PySAL (SciPy India 2020, December)
 - Spatial Data Science with PySAL (NARSC 2020, San Diego, November)
 - Spatial Data Science with PySAL (SpatialAPI 2020, Seattle, October)
@@ -36,7 +37,7 @@
 - GIS for Public Policy
 - Spatial Dimensions of Public Policy
 - Quantitative Methods for Public Policy
-- Regional Policy-Making Across Administrative Juristictions
+- Regional Policy-Making Across Administrative Jurisdictions
 
 #### Arizona State University
 
@@ -65,7 +66,7 @@
 
 #### Post Doctoral Positions
 
-- 2020- Xin Fang.* Scalable Geospatial Analytics
+- 2020-2021 Xin Feng.* Scalable Geospatial Analytics
 - 2018-2020 Wei Kang.* Spatiotemporal Analytics
 - 2018-2020 Su Han.* Neighborhoods in Space-Time Contexts
 - 2018-2019  Renan Cortes.* Neighborhoods in Space-Time Contexts
@@ -128,6 +129,9 @@
   Space. SDSU-UCSB Joint Doctoral Program.
 - 1998 Long Gen Ying. Modeling the Temporal and the Spatial Dynamics of Chinese
   Economic Growth. SDSU-UCSB Joint Doctoral Program.
+
+#### Masters In Progress
+- Jessica Embury. San Diego State University
 
 
 #### Masters Completed
