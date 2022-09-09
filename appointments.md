@@ -21,18 +21,14 @@
 
 ### Academic Appointments
 
-- Founding Director, Center for Geospatial Sciences, University of California, Riverside
-- Professor, School of Public Policy, University of California, Riverside
-- Cooperating Faculty Member, Department of Computer Science and Engineering, University of California, Riverside
-- Faculty Research Affiliate Regional Research Institute, West Virginia
-  University
-- Affiliate Research Professor Regional Economics Applications
-  Laboratory, The University of Illinois at Urbana-Champaign
-- Adjunct Professor Department of Geography, San Diego State
-  University
+- Founding Director, Center for Open Geographical Science, San Diego State University
+- Professor, Department of Geoography, San Diego State University
 
 #### Prior Academic Appointments
 
+- 2017-22 Founding Director, Center for Geospatial Sciences, University of California, Riverside
+- 2017-22 Professor, School of Public Policy, University of California, Riverside
+- 2017-22 Cooperating Faculty Member, Department of Computer Science and Engineering, University of California, Riverside
 - 2008-17 Professor, School of Geographical Sciences and Urban Planning, Arizona State University
 - 2007-08 Chair, Department of Geography, San Diego State
 - 2006-08 Co-director, Center For Earth Systems Analysis Research (CESAR), Department of Geography, San Diego State University
