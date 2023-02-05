@@ -12,6 +12,9 @@
 1. 2023 Rey, S.J. and E. Casimiro Vieyra. "Spatial inequality and place mobility
    in Mexico: 2000–2015." *Journal of Applied Geography*.  
    https://doi.org/10.1016/j.apgeog.2023.102871.
+1. 2023 Rey, S.J. and E. Casimiro Vieyra. "Spatial inequality and place mobility
+   in Mexico: 2000–2015." *Journal of Applied Geography*.  
+   doi: [10.1016/j.apgeog.2023.102871](https://doi.org/10.1016/j.apgeog.2023.102871)
 1. 2023 Wei, R., E. Knaap and S.J. Rey. "American Community Survey (ACS) data
    uncertainty and the analysis of segregation dynamics." *Population Research and
    Policy Review*.  
@@ -57,6 +60,10 @@ https://doi-org.libproxy.sdsu.edu/10.1111/gean.12330.
    neighborhoods in U.S. metropolitan areas from 1980 to 2010: stability,
    growth, and polarization. Urban Studies 59 (3): 2774–2800.  
    https://doi.org/10.1177/00420980211042549.
+1. 2022 Wei, R., S.J. Rey, T. Grubesic. "A probabilistic approach to address
+   data uncertainty in regionalization." *Geographical Analysis*  54 (2):
+   405-426.  
+   https://doi.org/10.1111/gean.12282
 1. 2021 Gaboardi, J., S.J. Rey, S. Lumnitz.  spaghetti: spatial network analysis
    in PySAL. Journal of Open Source Software,  6(62), 2826.  
    https://doi.org/10.21105/joss.0282
@@ -68,19 +75,26 @@ https://doi-org.libproxy.sdsu.edu/10.1111/gean.12330.
 1. 2021 Franklin Rey, S., J. Franklin, S.J. Rey. "Microplastic pollution on
    island beaches, Oahu, Hawai'i." PLOS One.  
    https://doi.org/10.1371/journal.pone.0247224.
-1. 2021 Wei, R., S.J. Rey, T. Grubesic. "A probabilistic approach to address
-   data uncertainty in regionalization." Geographical Analysis. Accepted 2021-02-01.
 1. 2021 Delmelle, E. and S.J. Rey. "Neighborhood effects and neighborhood
-   dynamics." Geographical Analysis. Accepted 2021-01-14.
+   dynamics." *Geographical Analysis* 53 (2): 167-169.  
+   https://doi.org/10.1111/gean.12280
 1. 2021 Reades, J. and S.J. Rey. "Geographical Python Teaching Resources:
-   GeoPyTeR". Journal of Geographical Systems. Accepted 2021-01-08.
+   GeoPyTeR". *Journal of Geographical Systems* 23: 579–597.  
+   https://link.springer.com/article/10.1007/s10109-021-00346-6
 1. 2021 Rey, S.J., R. Cortes, E. Knaap. "Comparative spatial segregation
-   analytics." Spatial Demography 9: 31-56.  
+   analytics." *Spatial Demography* 9: 31-56.  
    https://doi.org/10.1007/s40980-021-00075-w
 1. 2021 Wei, R., S.J. Rey, E. Knaap. "Efficient regionalization for spatially
-   explicit neighborhood delineation." International Journal of Geographical
-   Information Science, 35:  135-151.  
+   explicit neighborhood delineation." *International Journal of Geographical
+   Information Science* 35:  135-151.  
    https://doi.org/10.1080/13658816.2020.1759806
+1. 2021 Rey, S.J. "Geographical Analysis: Reflections of a recovering editor."
+   *Geographical Analysis* 53 (1): 38-46.  
+   https://doi.org/10.1111/gean.12193
+1. 2021 Wolf, L.J., E. Knaap, and S.J. Rey. "Geosilhouettes: geographical
+   measures of cluster fit." *Environment and Planning B: Urban Analytics and
+   City Science* 48 (3): 521-539.  
+   https://doi.org/10.1177%2F2399808319875752.
 1. 2020 Rowe, Francisco, Maier, Gunther, Arribas-Bel, Daniel, and Sergio J. Rey.
    "The Potential of Notebooks for Scientific Publication, Reproducibility, and
    Dissemination." *Region* 7 (3):  E1-E5.  
@@ -90,35 +104,69 @@ https://doi-org.libproxy.sdsu.edu/10.1111/gean.12330.
    Spatial-Statistical-Visual Analytics." *Journal of Geovisualization and Spatial
    Analysis* 4 (17).  
    https://doi.org/10.1007/s41651-020-00056-5
-1. 2020 Rey, S.J., S. Han, W. Kang, E. Knaap, R. Cortes. "A Visual Analytics System for Space–Time Dynamics of Regional Income Distributions Utilizing Animated Flow Maps and Rank-based Markov Chains." Geographical Analysis. DOI: 10.1111/gean.12239.
-1. 2020 Lumnitz, S., D. Arribas-Bel, R.X. Cortes, J.D. Gaboardi, V. Griess, W. Kang, T.M. Oshan, L. Wolf, and S. Rey.  "splot - visual analytics for spatial statistics". Journal of Open Source Software, 5(47), 1882. https://doi.org/10.21105/joss.01882.
-1. 2020 Kang, W.,  S.J. Rey, L. Wolf, E. Knaap, S. Han. "Sensitivity of sequence methods in the study of neighborhood change in the United States." Computers, Environent and Urban Systems.  https://doi.org/10.1016/j.compenvurbsys.2020.101480.
-1. 2020 Cortes, R.X., S.J. Rey, E. Knaap, and L.J. Wolf. "An Open-Source Framework for Non-Spatial and Spatial Segregation Measures: The PySAL Segregation Module." Journal of Computational Social Sciences,  3, 135–166. https://doi.org/10.1007/s42001-019-00059-3
-1. 2019 Han, S., S.J. Rey, E. Knaap, W. Kang, and L.J. Wolf. "Adaptive Choropleth Mapper: an Open-Source Web-Based Tool for Synchronous Exploration of Multiple Variables At Multiple Spatial Extents." International Journal of Geo-Information, 8(11) 509-527. https://doi.org/10.3390/ijgi8110509
-1. 2019 Kang, W. and S.J. Rey. "Inference for income mobility measures in the presence of spatial dependence." International Regional Science Review. Forthcoming.
+1. 2020 Rey, S.J., S. Han, W. Kang, E. Knaap, R. Cortes. "A Visual Analytics
+   System for Space–Time Dynamics of Regional Income Distributions Utilizing
+   Animated Flow Maps and Rank-based Markov Chains." *Geographical Analysis* 52
+   (4): 537-557.  
+   https://doi.org/10.1111/gean.12239
+1. 2020 Lumnitz, S., D. Arribas-Bel, R.X. Cortes, J.D. Gaboardi, V. Griess,
+   W. Kang, T.M. Oshan, L. Wolf, and S. Rey.  "splot - visual analytics for
+   spatial statistics". *Journal of Open Source Software* 5 (47): 1882.  
+   https://doi.org/10.21105/joss.01882.
+1. 2020 Kang, W., S.J. Rey, L. Wolf, E. Knaap, S. Han. "Sensitivity of sequence
+   methods in the study of neighborhood change in the United States."
+   *Computers, Environent and Urban Systems* 81: 101480.  
+   https://doi.org/10.1016/j.compenvurbsys.2020.101480.
+1. 2020 Cortes, R.X., S.J. Rey, E. Knaap, and L.J. Wolf. "An Open-Source
+   Framework for Non-Spatial and Spatial Segregation Measures: The PySAL
+   Segregation Module." *Journal of Computational Social Sciences* 3:
+   135–166.  
+   https://doi.org/10.1007/s42001-019-00059-3
+1. 2019 Han, S., S.J. Rey, E. Knaap, W. Kang, and L.J. Wolf. "Adaptive
+   Choropleth Mapper: an Open-Source Web-Based Tool for Synchronous Exploration
+   of Multiple Variables At Multiple Spatial Extents." *International Journal of
+   Geo-Information* 8 (11): 509-527.  
+   https://doi.org/10.3390/ijgi8110509
+1. 2019 Kang, W. and S.J. Rey. "Inference for income mobility measures in the
+   presence of spatial dependence." *International Regional Science
+   Review* 43 (1-2): 10-39.  
+   https://doi.org/10.1177/0160017619826291
 1. 2019 Dony, C.C., A. Magdy, S.J. Rey, A. Nara, T. Herman, and M. Solem. "RPP
    for geocomputation: Partnering on curriculum in geography and computer
-   science."  In 2019 Research on Equity and Sustained Participation in
-   Engineering, Computing, and Technology (RESPECT) IEEE: 12-13. DOI:
+   science."  In 2019 *Research on Equity and Sustained Participation in
+   Engineering, Computing, and Technology (RESPECT) IEEE*: 12-13.  
    https://doi.org/10.1109/RESPECT46404.2019.8985934
 1. 2019 Han, S., M. Tsou, E. Knaap, S.J. Rey, and G. Cao. "How do cities flow in
    an emergency? Tracing human mobility patterns during a natural disaster with
-   big data and geospatial data science." Urban Science,  3(2), 51;
-   https://doi.org/10.3390/urbansci3020051
-1. 2019 Rey, S.J. "PySAL: The first 10 years." Spatial Economic Analysis.  
+   big data and geospatial data science." *Urban Science*  3 (2): 51.  
+   https://doi.org/10.3390/urbansci3020051.
+1. 2019 Rey, S.J. "PySAL: The first 10 years." *Spatial Economic Analysis* 14
+(3): 273-282.  
    https://doi.org/10.1080/17421772.2019.1593495
-1. 2019 Rey, S.J. "Geographical Analysis: Reflections of a recovering editor." Geographical Analysis.  https://doi.org/10.1111/gean.12193
-1. 2019 Rey, S.J., W. Kang, and  L.J. Wolf. ‘Regional inequality dynamics, stochastic dominance, and spatial dependence’. Papers in Regional Science, vol 98., pp. 861-881.
-1. 2019 Wolf, L.J., E. Knaap, and S.J. Rey. "Geosilhouettes: geographical
-   measures of cluster fit." Environment and Planning B: Urban Analytics and
-   City Science. Forthcoming.  
-   https://doi.org/10.1177%2F2399808319875752.
-1. 2018 Almasluikh, A., A. Magdy, and S. J. Rey. “Spatio-temporal analysis of market semantics over large public geosocial media data.” Journal of Location Based Services.  
+1. 2019 Rey, S.J., W. Kang, and L.J. Wolf. ‘Regional inequality dynamics,
+   stochastic dominance, and spatial dependence’. *Papers in Regional Science*
+   98 (2): 861-881.  
+   https://doi.org/10.1111/pirs.12393.
+1. 2018 Almasluikh, A., A. Magdy, and S. J. Rey. “Spatio-temporal analysis of
+   market semantics over large public geosocial media data.” *Journal of
+   Location Based Services* 12 (3-4): 215-230.  
    https://doi.org/10.1080/17489725.2018.1547428.
-1. 2018 Rey, S.J., E. Knaap, S. Han, L.J. Wolf, and W. Kang. "Spatio-temporal analysis of socioeconomic neighborhoods: The Open Source Longitudinal Neighborhood Analysis Package (OSLNAP)." Proceedings of the 17th Python in Science Conference (SciPy 2018). Pages 121-128. <https://doi.org/10.25080/Majora-4af1f417-012>.
-1. 2018 Rey, S.J. "Bells in space: The spatial dynamics of US interpersonal and interregional income inequality." International Regional Science Review, 41(2) 152-182. <https://doi.org/10.1177/0160017615614899>.
-1. 2018 Kang, W. and S.J. Rey. "Conditional and joint tests for spatial effects in discrete Markov chain models of regional income distribution dynamics." Annals of Regional Science, 61(1): 73-93.  <https://doi.org/10.1007/s00168-017-0859-9>.
-1. 2018 Rey, S.J. "Code as Text: Open Source Lessons for Geospatial Research and Education." In Thill, J-C. and S. Dragicevic (eds.) Geocomputational Analysis and Modeling of Regional Systems. Springer. Pages 7-21.
+1. 2018 Rey, S.J., E. Knaap, S. Han, L.J. Wolf, and W. Kang. "Spatio-temporal
+   analysis of socioeconomic neighborhoods: The Open Source Longitudinal
+   Neighborhood Analysis Package (OSLNAP)." *Proceedings of the 17th Python in
+   Science Conference (SciPy 2018)* 121-128.  
+   https://doi.org/10.25080/Majora-4af1f417-012.
+1. 2018 Rey, S.J. "Bells in space: The spatial dynamics of US interpersonal and
+   interregional income inequality." *International Regional Science Review*
+   41(2): 152-182.  
+   https://doi.org/10.1177/0160017615614899.
+1. 2018 Kang, W. and S.J. Rey. "Conditional and joint tests for spatial effects
+   in discrete Markov chain models of regional income distribution dynamics."
+   *Annals of Regional Science* 61 (1): 73-93.  
+   https://doi.org/10.1007/s00168-017-0859-9.
+1. 2018 Rey, S.J. "Code as Text: Open Source Lessons for Geospatial Research and
+   Education." In Thill, J-C. and S. Dragicevic (eds.) Geocomputational Analysis
+   and Modeling of Regional Systems. Springer. Pages 7-21.
 1. 2018 Smith, R. and S.J. Rey "Spatial Approaches to Measure Subnational Inequality: Implications for Sustainable Development Goals". Development and Policy Review, 36:O657–O675. <https://doi.org/10.1111/dpr.12363>.
 1. 2017 Clark, S.D. and S.J. Rey.  "Temporal dynamics in local vehicle ownership in Great Britan." Journal of Transport Geography, 62: 30-37.
 1. 2017 Fan, C., S.W. Myint, S.J. Rey and W. Li. "Time series anaysis of urban dynamics using sequential Landsat imagery and spatial statistical modeling." International Journal of Applied Earth Observation and Geoinformation, 58:12-25. <https://doi.org/10.1016/j.jag.2017.01.009>.
