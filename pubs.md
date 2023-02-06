@@ -11,7 +11,7 @@
 #### Refereed Journal Articles and Book Chapters
 1. 2023 Rey, S.J. and E. Casimiro Vieyra. "Spatial inequality and place mobility
    in Mexico: 2000–2015." *Journal of Applied Geography*.  
-   doi: [10.1016/j.apgeog.2023.102871](https://doi.org/10.1016/j.apgeog.2023.102871)
+   doi: [10.1016/j.apgeog.2023.102871](https://doi.org/10.1016/j.apgeog.2023.102871).
 1. 2023 Wei, R., E. Knaap and S.J. Rey. "American Community Survey (ACS) data
    uncertainty and the analysis of segregation dynamics." *Population Research and
    Policy Review*.  
@@ -144,6 +144,10 @@
    stochastic dominance, and spatial dependence’. *Papers in Regional Science*
    98 (2): 861-881.  
    doi: [10.1111/pirs.12393](https://doi.org/10.1111/pirs.12393).
+1. 2019 Rey, S.J. "Spatial dynamics and space-time data analysis." In
+  M. Fischer and P. Nijkamp (editors). Handbook of Regional Science.
+  Springer.  
+  doi: [10.1007/978-3-642-36203-3_78-1](https://doi.org/10.1007/978-3-642-36203-3_78-1).
 1. 2018 Almasluikh, A., A. Magdy, and S. J. Rey. “Spatio-temporal analysis of
    market semantics over large public geosocial media data.” *Journal of
    Location Based Services* 12 (3-4): 215-230.  
@@ -292,282 +296,337 @@
   Analysis." *Professional Geographer* 66(1): 102-111.  
   doi: [10.1080/00330124.2013.765293](https://doi.org/10.1080/00330124.2013.765293).
 1. 2013 Anselin, L., A.T. Murray and S.J. Rey. "Spatial Analysis." In T.
-  Little (ed.) Oxford Handbook of Quantitative Methods. Oxford
-  University Press. Pages 154-174.
+  Little (ed.) *Oxford Handbook of Quantitative Methods*. Oxford
+  University Press. Pages 154-174.  
+  doi: [10.1093/oxfordhb/9780199934898.013.0008](https://doi.org/10.1093/oxfordhb/9780199934898.013.0008).
 1. 2013 Franklin, J., G. Keppel, E. Webb, J. Seamon, S. Rey, D. Steadman,
   D. Drake and S. Wiser. "Dispersal limitation, speciation, environmental
   filtering and niche differentiation influence forest tree communities in
-  West Polynesia." Journal of Biogeography, 40: 988-99. 
+  West Polynesia." *Journal of Biogeography* 40: 988-99.  
+  doi: [https://doi.org/10.1111/jbi.12038](https://doi.org/10.1111/jbi.12038).
 1. 2013 Laura, J. and S.J. Rey. "Improved parallel optimum choropleth map
-  classification." In Shi, X., V. Kindratenko and C. Yang (eds.) Modern Accelerator Technologies
-  (MAT) for Geographic Information Science. Springer: Berlin. Pages
-  197-212.
+  classification." In Shi, X., V. Kindratenko and C. Yang (eds.) *Modern Accelerator Technologies
+  (MAT) for Geographic Information Science*. Springer: Berlin. Pages
+  197-212.  
+  doi: [10.1007/978-1-4614-8745-6_15](https://doi.org/10.1007/978-1-4614-8745-6_15).
 1. 2013 Murray, A.T., Grubesic, T.H., Elizabeth A., Wei, M.R., Rey, S.J,
-  Anselin, L. and M.L. Griffin: Convicted Sex Offender Residential Movements.
-  In M. Leitner (ed.) Crime Modeling and Mapping using Geospatial
-  Technologies. Springer: Berlin, 51-71.
+  Anselin, L. and M.L. Griffin. "Convicted Sex Offender Residential Movements".
+  In M. Leitner (ed.) *Crime Modeling and Mapping using Geospatial
+  Technologies*. Springer: Berlin, 51-71.  
+  doi: [10.1007/978-94-007-4997-9_3](https://doi.org/10.1007/978-94-007-4997-9_3).
 1. 2013 Rey, S.J., L. Anselin, R. Pahle, X. Kang, and P. Stephens.
   "Parallel Optimal Choropleth Map Classification in PySAL."
-  International Journal of Geographical Information Science,
-  27(5): 1023-1039
+  *International Journal of Geographical Information Science*
+  27(5): 1023-1039.  
+  doi: [10.1080/13658816.2012.752094](https://doi.org/10.1080/13658816.2012.752094).
 1. 2013 Rey, S.J.  and R. Smith. "A spatial decomposition of the Gini
-  coefficient." Letters in Spatial and Resources Sciences., 6(2):
-  52-70.
+  coefficient." *Letters in Spatial and Resources Sciences* 6(2):
+  52-70.  
+  doi: [10.1007/s12076-012-0086-z](https://doi.org/10.1007/s12076-012-0086-z).
 1. 2013 Sastre-Gutierrez, M.L. and S.J. Rey. "Space-time income
-  distribution dynamics in Mexico." Annals of GIS, 19(3):
-  195-207.
+  distribution dynamics in Mexico." *Annals of GIS* 19(3):
+  195-207.  
+  doi: [10.1080/19475683.2013.806354](https://doi.org/10.1080/19475683.2013.806354).
 1. 2012 Anselin, L. and S.J. Rey. "Spatial econometrics in an age of
-  CyberGIS." International Journal of Geographical Information
-  Science. 26(12): 2211-2226.
+  CyberGIS." *International Journal of Geographical Information
+  Science* 26(12): 2211-2226.  
+  doi: [10.1080/13658816.2012.664276](https://doi.org/10.1080/13658816.2012.664276)
 1. 2012 Kang, X. and S.J. Rey. "Parallelizing Max-P-Regions Spatial
-  Clustering Method in PySAL." Proceedings International Workshop on Modern Accelerator
-  Technologies for GIScience. Columbus.
+  Clustering Method in PySAL." *Proceedings International Workshop on Modern Accelerator
+  Technologies for GIScience*. Columbus.
 1. 2012 Mack, E., Malizia, N. and S.J. Rey. "Population shift-bias in
-  tests of space-time interaction." Computers, Environment and Urban
-  Systems, 36(6): 500-512.
+  tests of space-time interaction." *Computers, Environment and Urban
+  Systems* 36(6): 500-512.  
+  doi: [10.1016/j.compenvurbsys.2012.05.001](https://doi.org/10.1016/j.compenvurbsys.2012.05.001).
 1. 2012 Murray, A.T., P. Gober, L. Anselin, S.J. Rey, D.A. Sampson, P.D.
   Padegimas and Y. Liu. "Spatial optimization models for water supply
-  allocation." Water Resources Management, 26(8): 2243-57. 
-1. 2012 Rey, S.J. "Spatial dynamics and space-time data analysis." In
-  M. Fischer and P. Nijkamp (editors). Handbook of Regional Science.
-  Springer. Forthcoming. 
+  allocation." *Water Resources Management* 26(8): 2243-57.  
+  doi: [10.1007/s11269-012-0013-5](https://doi.org/10.1007/s11269-012-0013-5).
 1. 2012 Rey, S.J. "Open source spatial analysis: lessons for research and
-  education from PySAL. Proceedings of the Open Source Geospatial
-  Research and Education Symposium, pages 64-68.
+  education from PySAL. *Proceedings of the Open Source Geospatial
+  Research and Education Symposium* pages 64-68.
 1. 2012 Rey, S.J., E.A. Mack and J. Koschinsky. "Exploratory space-time
-  analysis of burglary patterns." Journal of Quantitative Criminology,
-  28(3): 509-531.
-1. 2012 Sastre-Guitierrez, Myrna L. y S.J. Rey. "Movilidad Espacial
-del Ingreso en Mexico, en Analysis Espacial y Regional." Crecimiento,
-Concentacion Economica, Desarllo y Espacio. Srie Analisis Regional.
-Coordinadores: Mendoz, MaA., Quintana, . Asuad, N. Plaza Y.
-1. 2011 Duque, J.C., L. Anselin and S.J. Rey. "The max p-region problem."
- Journal of Regional Science DOI: 10.1111/j.1467-9787.2011.00743.x.
-1. 2011 Elias, M. and S.J. Rey. "Educational convergence in Peru." 
-Region et Developpement, 33: 107-134. 
+  analysis of burglary patterns." *Journal of Quantitative Criminology*
+  28(3): 509-531.  
+  doi: [10.1007/s10940-011-9151-9](https://doi.org/10.1007/s10940-011-9151-9).
+1. 2012 Sastre-Guitierrez, Myrna L. y S.J. Rey. "Movilidad Espacial del Ingreso
+en Mexico, en Analysis Espacial y Regional."*Crecimiento, Concentacion
+Economica, Desarllo y Espacio. Srie Analisis Regional*.
+Coordinadores: Mendoz, MaA., Quintana, . Asuad, N. Plaza Y.  
+   doi: [10.13043/dys.81.3](https://doi.org/10.13043/dys.81.3). 
+1. 2011 Duque, J.C., L. Anselin and S.J. Rey. "The max p-regions problem."
+ *Journal of Regional Science* 52(3): 397-419.  
+ doi: [10.1111/j.1467-9787.2011.00743.x](https://doi.org/10.1111/j.1467-9787.2011.00743.x).
+1. 2011 Elias, M. and S.J. Rey. "Educational convergence in Peru."  *Region et
+Developpement* 33: 107-134.  
+doi: [journl/v33y2011p107-135.html](https://ideas.repec.org/a/tou/journl/v33y2011p107-135.html).
 1. 2011 Murray, A.T, J. Koschinsky, Y. Liu, S.J. Rey and L. Brown. "Are
   foreclosures contagious? An exploratory space-time analysis of Ohio's
-  Franklin County, 2001-2008." International Journal of Applied
-  Geospatial Research. Forthcoming. 
+  Franklin County, 2001-2008." *International Journal of Applied
+  Geospatial Research* 4: 1-18.  
+  doi: [10.4018/jagr.2013100102](https://www.igi-global.com/article/are-foreclosures-contagious/95192).
 1. 2011 Murray, A.T, Y. Liu, S.J. Rey and L. Anselin. "Exploring movement
-  object patterns." The Annals of Regional Science. DOI: 10.1007/s00168-011-0459-z.
+  object patterns." *The Annals of Regional Science* 49: 471–484.  
+  doi:[10.1007/s00168-011-0459-z](https://doi.org/10.1007/s00168-011-0459-z).
 1. 2011 Rey, S.J., L. Anselin, D. Folch, D. Arribas, M.L. Sastre Gutierrez
-  and L. Interlante. "Measuring spatial dynamics in metropolitan areas".
-  Economic Development Quarterly 25, 54-64.
+  and L. Interlante. "Measuring spatial dynamics in metropolitan areas."
+  *Economic Development Quarterly* 25: 54-64.  
+  doi: [10.1177/0891242410383414](https://doi.org/10.1177/0891242410383414).
 1. 2011 Rey, S.J. and D.C. Folch "Impact of spatial effects on income
-  segregation indices." Computers, Environment and Urban Systems, 35:
-  431-441.
+  segregation indices." *Computers, Environment and Urban Systems* 35:
+  431-441.  
+  doi: [10.1016/j.compenvurbsys.2011.07.008](https://doi.org/10.1016/j.compenvurbsys.2011.07.008).
 1. 2011 Rey, S.J., A.T. Murray, and L. Anselin. "Visualizing regional
-  distribution dynamics." Letters in Spatial and Resource Sciences,
-4: 81-90.
+  distribution dynamics." *Letters in Spatial and Resource Sciences*
+4: 81-90.  
+   doi: [10.1007/s12076-010-0048-2](https://doi.org/10.1007/s12076-010-0048-2).
 1. 2011 Schmidt, C.R., S.J. Rey and A. Skupin. "Effects of irregular topology
-  on self-organizing maps." International Regional Science Review, 34:
-  215-229.
+  on self-organizing maps." *International Regional Science Review* 34:
+  215-229.  
+  doi: [10.1177/0160017610387297](https://doi.org/10.1177/0160017610387297).
 1. 2011 Ye, X. and S.J. Rey. "A framework for exploratory space-time
-  analysis of economic data." The Annals of Regional Science.
-  DOI: 10.1007/s00168-011-0470-4.
+  analysis of economic data." *Annals of Regional Science* 50: 315-339.  
+  doi: [10.1007/s00168-011-0470-4](https://doi.org/10.1007/s00168-011-0470-4).
 1. 2010 Anselin, L. and S.J. Rey. "Perspectives on spatial data
-  analysis." In Anselin, L. and S.J. Rey (eds). Perspectives on Spatial Data
-  Analysis. Springer Verlag, Berlin, pages 1-20.
+  analysis." In Anselin, L. and S.J. Rey (eds). *Perspectives on Spatial Data
+  Analysis*. Springer Verlag, Berlin, pages 1-20.  
+  doi: [10.1007/978-3-642-01976-0_1](https://doi.org/10.1007/978-3-642-01976-0_1).
 1. 2010 Anselin, L., S.J. Rey and J. Koschinsky. "Flexible geospatial
   visual analytics and simulation technologies to enhance criminal justice
-  decision support systems." Crime Mapping, A Journal of Research and
-  Practice, 2: 10-31.
+  decision support systems." *Crime Mapping, A Journal of Research and
+  Practice* 2: 10-31.  
+  doi: [CMJ/Articles/2010020101.html](https://www.cjresearch.com/CMJ/Articles/2010020101.html).
 1. 2010 Duque, J.C., Rey, S.J and D.A. Gomez. Identifying industry
-  clusters in Colombia based on graph theory. Ensayos Sobre Poitica
-  Economica 27(59):14-45.
-1. 2010 Fitch, D.T., D. Stow, A. Hope and S.J. Rey. "MODIS vegetation metrics as
-	indicators of hydrological response in watersheds of California
-	Mediterranean-Type climate zones." Remote Sensing of the
-	Environment. 114: 2513-2523.
+  clusters in Colombia based on graph theory. *Ensayos Sobre Poitica
+  Economica* 27(59):14-45.
+1. 2010 Fitch, D.T., D. Stow, A. Hope and S.J. Rey. "MODIS vegetation metrics as indicators of hydrological response in watersheds of California Mediterranean-Type climate zones." *Remote Sensing of the Environment*. 114: 2513-2523.  
+   doi: [10.1016/j.rse.2010.05.026](https://doi.org/10.1016/j.rse.2010.05.026).
 1. 2010 Rey, S.J. and L. Anselin. "PySAL a Python library for spatial analytical
-	methods." In M.M. Fischer and A. Getis (eds.) Handbook of
-	Applied Spatial Analysis. Springer Verlag, Berlin, pages 175-193.
+	methods." In M.M. Fischer and A. Getis (eds.) *Handbook of Applied Spatial
+	Analysis*. Springer Verlag, Berlin, pages 175-193.  
+	doi: [10.1007/978-3-642-03647-7_11](https://doi.org/10.1007/978-3-642-03647-7_11).
 1. 2010 Rey, S.J. and M.V. Janikas. "STARS: Space-Time Analysis of Regional
-	Systems." In M.M. Fischer and A. Getis (eds.) Handbook of
-	Applied Spatial Analysis. Springer Verlag, Berlin, pages 91-112.
+	Systems." In M.M. Fischer and A. Getis (eds.) *Handbook of
+	Applied Spatial Analysis*. Springer Verlag, Berlin, pages 91-112.  
+	doi: [10.1007/978-3-642-03647-7_6](https://doi.org/10.1007/978-3-642-03647-7_6).
 1. 2010 Rey, S.J. and M.L. Sastre Gutierrez. "Interregional inequality
-  dynamics in Mexico." Spatial Economic Analysis, 5, 277-298. 
+  dynamics in Mexico." *Spatial Economic Analysis* 5, 277-298.  
+  doi: [10.1080/17421772.2010.493955](https://doi.org/10.1080/17421772.2010.493955).
 1. 2010 Rey, S.J. and X. Ye "Comparative Spatial Dynamics of Regional
-  Systems ". In A. Paez, J. Le Gallo, R.Buliung and S. Dall'Erba (eds.)
-  Progress in Spatial Analysis: Theory and Computation, and Thematic
-  Applications. Springer Verlag, Berlin, pages 441-464.
+  Systems." In A. Paez, J. Le Gallo, R.Buliung and S. Dall'Erba (eds.)
+  *Progress in Spatial Analysis: Theory and Computation, and Thematic
+  Applications*. Springer Verlag, Berlin, pages 441-464.  
+  doi: [10.1007/978-3-642-03326-1_20](https://doi.org/10.1007/978-3-642-03326-1_20).
 1. 2009 Rey, S.J. "Show me the code: Open source and spatial analysis."
-  Journal of Geographical Systems, 11, 191-207.
+  *Journal of Geographical Systems*, 11, 191-207.  
+  doi: [10.1007/s10109-009-0086-8](https://doi.org/10.1007/s10109-009-0086-8).
 1. 2009 Rey, S.J., L. Anselin and M. Hwang "Manipulation of spatial
-  weights using web services." Proceedings of the 17th ACM SIGSPATIAL
-  International Conference on Advances in Geographic Information Systems,
-  pages 72-80. 
+  weights using web services." *Proceedings of the 17th ACM SIGSPATIAL
+  International Conference on Advances in Geographic Information Systems*
+  pages 72-80.  
+  doi: [10.1145/1653771.1653785](https://doi.org/10.1145/1653771.1653785).
 1. 2009 Rey, S.J. and J. Le Gallo "Spatial analysis of economic
-  convergence." In T.C. Mills and K. Patterson (eds.) Palgrave Handbook
-  of Econometrics Volume II: Applied Econometrics. Palgrave Macmillan, New York, pages
-  1251-1290.
+  convergence." In T.C. Mills and K. Patterson (eds.) *Palgrave Handbook
+  of Econometrics Volume II: Applied Econometrics*. Palgrave Macmillan, New York, pages
+  1251-1290.  
+  doi: [10.1057/9780230244405_27](https://doi.org/10.1057/9780230244405_27).
 1. 2008 Gutierrez, M.L. and S.J. Rey "Polarizacion espacial y dinamicas
-  de la desigualdad interregional en Mexico." Problemas del Desarrollo.
-  38: 181-202.
+  de la desigualdad interregional en Mexico." *Problemas del Desarrollo*
+  38: 181-202.  
+  doi: [10.22201/iiec.20078951e.2008.155.7742](https://doi.org/10.22201/iiec.20078951e.2008.155.7742).
 1. 2008 Duque, J.C. and S.J. Rey "Network based approaches towards industrial
-  clustering." In G. Maier and U. Blien (eds.) The economics of
-  regional clusters: Networks technology and policy. Edward Elgar, p 41-68.
+  clustering." In G. Maier and U. Blien (eds.) *The economics of
+  regional clusters: Networks technology and policy*. Edward Elgar, p 41-68.
 1. 2008 Janikas, M.V. and S.J. Rey "On the Relationships Between Spatial Clustering, Inequality, and
-  Economic Growth in the United States: 1969-2000."Region et
-  Developpement, 27: 13-34. 
+  Economic Growth in the United States: 1969-2000." *Region et
+  Developpement* 27: 13-34. 
 1. 2007 Gutierrez, M. and S. J. Rey "Spatial income mobility in
-  Mexico." Revista Latinoamericana de Economia. 
+  Mexico." *Revista Latinoamericana de Economia*. 
 1. 2007 Rey, S.J. and L. Anselin "PySAL a Python library for spatial analytical
-	methods." The Review of Regional Studies, 37: 5-27. 
+	methods." *The Review of Regional Studies* 37: 5-27.  
+	doi: [10.52324/001c.8285](https://doi.org/10.52324/001c.8285).
 1. 2007 Tague, C., M. Farrell, G. Grant, S. Lewis and S.J. Rey "Hydrogeologic
   controls on summer stream temperatures in the McKenzie River Basin,
-  Oregon." Hydrological Processes, 21: 3228-3300.
+  Oregon." *Hydrological Processes* 21: 3228-3300.  
+  doi: [10.1002/hyp.6538](https://doi.org/10.1002/hyp.6538).
 1. 2007  Franklin, J. and S.J. Rey "Spatial patterns of regeneration in
   secondary and late-successional tropical forest suggest recruitment
-  limitations."  Journal of Tropical Ecology, 23: 1-12.
+  limitations."  *Journal of Tropical Ecology* 23: 1-12.  
+  doi: [10.1017/S0266467406003774](https://doi.org/10.1017/S0266467406003774).
 1. 2006 Bode, E. and S.J. Rey "The spatial dimenstions of economic
-  growth and convergence". Papers in Regional Science, 85: 171-176.
+  growth and convergence." *Papers in Regional Science*, 85: 171-176.  
+  doi: [10.1111/j.1435-5957.2006.00073.x](https://doi.org/10.1111/j.1435-5957.2006.00073.x).
 1. 2006 Rey, S.J. and B. Dev "Sigma convergence in the presence of
-  spatial effects." Papers in Regional Science, 85: 217-234.
+  spatial effects." *Papers in Regional Science* 85: 217-234.  
+  doi: [10.1111/j.1435-5957.2006.00083.x](https://doi.org/10.1111/j.1435-5957.2006.00083.x).
 1. 2006 Rey, S.J.  "Integrated regional econometric+input-output
 	modeling: Issues and opportunities."  In A. Reggiani, K. Button and P.
-	Nijkamp (eds.) Planning Models. Edward Elgar.  (Reprint of Rey
-	2000). 
+	Nijkamp (eds.) *Planning Models*. Edward Elgar.  
 1. 2006 Rey, S.J. and L. Anselin "Recent Advances in Software for Spatial Analysis in the 
-  Social Sciences." Geographical Analysis. 38: 1-4.
+  Social Sciences." *Geographical Analysis* 38: 1-4.  
+  doi: [10.1111/j.0016-7363.2005.00670.x](https://doi.org/10.1111/j.0016-7363.2005.00670.x).
 1. 2006 Rey, S.J. and M.V. Janikas "STARS: Space-Time Analysis of Regional
-	Systems." Geographical Analysis. 38: 67-86.
+	Systems." *Geographical Analysis* 38: 67-86.  
+	doi: [10.1111/j.0016-7363.2005.00675.x](https://doi.org/10.1111/j.0016-7363.2005.00675.x).
 1. 2006 Rey, S.J. "STARS: Space-Time Analysis of Regional Systems."
   University of Redlands/Environmental Systems Research Incorporated
   Colloquium CD Series. ESRI. Redlands.
 1. 2005 Florax, R.J.G.M, H. Folmer and S.J. Rey "A Comment on
   Specification Searches in Spatial Econometrics: The Relevance of Hendry's
-  Methodology" Regional Science and Urban Economics. 36: 300-308.
+  Methodology." *Regional Science and Urban Economics* 36: 300-308.  
+  doi: [10.1016/j.regsciurbeco.2005.10.002](https://doi.org/10.1016/j.regsciurbeco.2005.10.002).
 1. 2005 Janikas, M.V. and S.J. Rey "Spatial clustering, inequality and
-   income convergence." Region et Developpement. 25: 41-64.
+   income convergence." *Region et Developpement* 25: 41-64.
 1. 2005 Rey, S.J. and M.V. Janikas "Regional convergence, inequality and space."
-	  Journal of Economic Geography. 5: 155-176.
+	  *Journal of Economic Geography* 5: 155-176.  
+	  doi: [10.1093/jnlecg/lbh044](https://doi.org/10.1093/jnlecg/lbh044).
 1. 2004 Rey, S.J., G. West and M.V. Janikas. "Uncertainty in integrated
-	regional models." Economic Systems Research. 16: 259-277. 
+	regional models." *Economic Systems Research* 16: 259-277.  
+	doi: [10.1080/0953531042000239365](https://doi.org/10.1080/0953531042000239365).
 1. 2004 Rey, S.J. "Walter Isard's impact on analytical human geographic
-	research." Journal of Geographical Systems. 6: 3-6.
+	research." *Journal of Geographical Systems* 6: 3-6.  
+	doi: [10.1007/s10109-003-0119-7](https://doi.org/10.1007/s10109-003-0119-7).
 1. 2004 Rey, S.J. and M.G. Boarnet. "A taxonomy of spatial econometric
 	models for simultaneous equations systems." In L.  Anselin, R.J.G.M.
-	Florax and S.J. Rey (eds.) Advances in Spatial Econometrics.
-	Methodology, Tools and Applications. Springer Verlag, Berlin.
-	Pages 99-119.
+	Florax and S.J. Rey (eds.) *Advances in Spatial Econometrics.
+	Methodology, Tools and Applications*. Springer Verlag, Berlin.
+	Pages 99-119.  
+	doi: [10.1007/978-3-662-05617-2_5](https://doi.org/10.1007/978-3-662-05617-2_5).
 1. 2004 Anselin, L., R.J.G.M. Florax and S.J. Rey. "Econometrics for
 	spatial models: Recent advances." In  L.  Anselin, R.J.G.M. Florax
-	and S.J. Rey (eds.) Advances in Spatial Econometrics.
+	and S.J. Rey (eds.) *Advances in Spatial Econometrics*.
 	Methodology, Tools and Applications. Springer Verlag, Berlin.
-	Pages 1-25.
+	Pages 1-25.  
+	doi: [10.1007/978-3-662-05617-2_1](https://doi.org/10.1007/978-3-662-05617-2_1).
 1. 2004 Rey, S.J. "Spatial analysis of regional economic growth,
 	inequality and change." In  M.F. Goodchild and D.G. Jannelle (eds.)
-	Spatially Integrated Social Science. Oxford University Press:
+	*Spatially Integrated Social Science*. Oxford University Press:
 	Oxford. Pages 280-299.
 1. 2004 Rey, S.J. "Spatial dependence in the evolution of regional income
 	distributions." In  A. Getis, J. Mur and H.  Zoeller (eds.)
-	Spatial Econometrics and Spatial Statistics. Palgrave,
+	*Spatial Econometrics and Spatial Statistics*. Palgrave,
 	Hampshire. Pages 194-213.
 1. 2004 Rey, S.J. and B. D. Montouri "U.S. regional income convergence: A
   spatial econometric perspective." In P. Cheshire and G. Duranton
-  (eds.) Recent Developments In Urban And Regional Economics. Edward
+  (eds.) *Recent Developments In Urban And Regional Economics*. Edward
   Elgar. Pages 389-404. (Reprint of Rey and Montouri 1999).
 1. 2004 Franklin, J., C. Coulter and S.J. Rey "Change in southern
   California chaparral community over 70 years related to fire history."
-  Journal of Vegetation Science.  15: 701-710.
+  *Journal of Vegetation Science*  15: 701-710.  
+  doi: [10.1111/j.1654-1103.2004.tb02312.x](https://doi.org/10.1111/j.1654-1103.2004.tb02312.x).
 1. 2003 Florax, R.J.G.M, H. Folmer and S.J. Rey. "Specification searches
 	in spatial econometrics: The relevance of Hendry's econometric
-	methodology." Regional Science and Urban Economics. 33:
-	557-579.
+	methodology." *Regional Science and Urban Economics* 33:
+	557-579.  
+	doi: [10.1016/S0166-0462(03)00002-4](https://doi.org/10.1016/S0166-0462(03)00002-4).
 1. 2003 Jerret, M.J., S.J. Rey, C. Dufournaud and D. Jones. "Measuring
 	the environmental "bottom line" along the U.S.-Mexico border:
-	Accounting framework and cases from the San Diego-Tijuana Region"
-	Annals of the Association of American Geographers. 93: 67-88.
+	Accounting framework and cases from the San Diego-Tijuana Region".
+	*Annals of the Association of American Geographers* 93: 67-88.  
+	doi: [10.1111/1467-8306.93106](https://doi.org/10.1111/1467-8306.93106). 
 1. 2002 Rey, S.J., M. Janikas, D. Larson and J.C. Snapp-Cook.  "Subject
 	and author indexes to 2001 regional science and related journal
-	literature." The International Regional Science Review.  25:
-	331-440.
+	literature." *International Regional Science Review*  25:
+	331-440.  
+	doi: [10.1177/016001702762481177](https://doi.org/10.1177/016001702762481177).
 1. 2002 Anselin, L. and S.J. Rey (Editors) New Tools for for Spatial
 	Data Analysis: Proceedings of a Workshop. Center for Spatially
 	Integrated Social Sciences. Santa Barbara. 
 1. 2002 LeSage, J.P. and S.J. Rey. "Restrictions in Integrated
-	Econometric+Input-Output Modeling." Trade, Networks and
-	Hierarchies: Modeling Regional and Interregional Economies. In
-	Geoffrey J.D. Hewings, Michael Sonis and David E. Boyce (eds.)
-	Springer-Verlag. Pages  251-266.
+	Econometric+Input-Output Modeling."  In Geoffrey J.D. Hewings, Michael Sonis
+	and David E. Boyce (eds.)  *Trade, Networks and Hierarchies: Modeling
+	Regional and Interregional Economies*.  Springer-Verlag. Pages 251-266.  
+	doi: [10.1007/978-3-662-04786-6_13](https://doi.org/10.1007/978-3-662-04786-6_13).
 1. 2002 Jerrett, M., S.J. Rey, C. Dufournaud, and D. Jones.
 	"Environmental accounting along the U.S.-Mexican border." In P.
-	Ganster (ed.) The U.S.-Mexican Border Environment: Economy and
-	Environment for a Sustainable Border Region: Now and in 2020. San
+	Ganster (ed.) *The U.S.-Mexican Border Environment: Economy and
+	Environment for a Sustainable Border Region: Now and in 2020*. San
 	Diego State University Press. San Diego. 103-141.
 1. 2002 Clement, N., S.J. Rey, N.A. Fuentes and A. Brugues. "The
 	U.S.-Mexican border economy in the NAFTA era: Implications for the
-	environment." In P.  Ganster (ed.) The U.S.-Mexican Border
+	environment." In P.  Ganster (ed.) *The U.S.-Mexican Border
 	Environment: Economy and Environment for a Sustainable Border Region:
-	Now and in 2020. San Diego State University Press. San Diego. 55-70.
+	Now and in 2020*. San Diego State University Press. San Diego. 55-70.
 1. 2001 Rey, S.J.,  D. Larson,  M. Janikas and Y.S. Kim.  "Subject and
 	author indexes to 2000 regional science and related journal
-	literature." The International Regional Science Review.  24:
-	345-410.
+	literature." *International Regional Science Review*  24:
+	345-410.  
+	doi: [10.1177/016001701761013439](https://doi.org/10.1177/016001701761013439).
 1. 2001 Rey, S.J. "Mathematical Models in Human Geography." In N.J.
-	Smelser and P.B. Baltes (eds.) International Encyclopedia of the
-	Social  Behavioral Sciences. 14: 9393-9399. Pergamon, Oxford.
+	Smelser and P.B. Baltes (eds.) *International Encyclopedia of the
+	Social  Behavioral Sciences* 14: 9393-9399. Pergamon, Oxford.
 1. 2001 Rey, S.J. "Spatial empirics for regional economic growth and
-	convergence." Geographical Analysis. 33 (3): 195-214.
+	convergence." *Geographical Analysis* 33 (3): 195-214.  
+	doi: [10.1111/j.1538-4632.2001.tb00444.x](https://doi.org/10.1111/j.1538-4632.2001.tb00444.x).
 1. 2001 Isserman, A.M., K. Mera, S.J. Rey, and M.C. Waters. "A portrait
-	in four encounters: William Alonso". International Regional
-	Science Review. 24: 293-301.
+	in four encounters: William Alonso". *International Regional
+	Science Review* 24: 293-301.  
+	doi: [10.1177/016001760102400302](https://doi.org/10.1177/016001760102400302).
 1. 2000 Rey, S.J.  "Integrated regional econometric+input-output
-	modeling: Issues and opportunities."  Papers in Regional
-	Science 79: 271-292.
+	modeling: Issues and opportunities."  *Papers in Regional
+	Science* 79: 271-292.  
+	doi: [10.1007/PL00013613](https://doi.org/10.1007/PL00013613).
 1. 2000 Rey, S.J. and L. Anselin. "Regional science publication patterns
-	in the 1990's." International Regional Science Review 23:
-	323-344
+	in the 1990's." *International Regional Science Review* 23:
+	323-344.  
+	doi: [10.1177/016001700761012](https://doi.org/10.1177/016001700761012).
 1. 2000 Anselin, L., S.J. Rey  and  E. Talen "The expanded and revised
-	IRSR subject and author index." International Regional Science
-	Review 23: 345-443.
+	IRSR subject and author index." *International Regional Science
+	Review* 23: 345-443.
 1. 1999 Rey, S.J.  and R.W.  Jackson. "Labor productivity and regional
-	econometric+input-output models."  Environment and Planning A
-	31: 1583-1599. 
+	econometric+input-output models."  *Environment and Planning A*
+	31: 1583-1599.  
+	doi: [10.1068/a311](https://doi.org/10.1068/a311).
 1. 1999 Rey, S.J. and B.D. Montouri. "U.S. regional income convergence: A
-	spatial econometric perspective." Regional Studies 33: 145-156.
+	spatial econometric perspective." *Regional Studies* 33: 145-156.  
+	doi: [https://doi.org/10.1080/00343409950122945](https://doi.org/10.1080/00343409950122945).
 1. 1998 Rey, S.J., P. Ganster, G. del Castillo, J. Alvarez, K.
 	Shellhammer, A. Sweedler and N. Clement. "The San Diego-Tijuana
-	Region." In J. Wilke and C.E. Smith (eds.) Integrating Cities
-	and Regions: NAFTA and the Caribbean Face Globalization.  UCLA
+	Region." In J. Wilke and C.E. Smith (eds.) *Integrating Cities
+	and Regions: NAFTA and the Caribbean Face Globalization*.  UCLA
 	Program on Mexico, Los Angeles.
 1. 1998 Rey, S.J. "The performance of strategies for integrating regional
-	econometric and input-output models."  The International
-	Regional Science Review 20: 1-36.
+	econometric and input-output models."  *International
+	Regional Science Review* 20: 1-36.  
+	doi: [10.1177/016001769802100101](https://doi.org/10.1177/016001769802100101). 
 1. 1997 Rey, S.J. "Integrating regional econometric and input-output
-	models: An evaluation of embedding strategies." Environment and
-	Planning A 29: 1057-1072.
+	models: An evaluation of embedding strategies." *Environment and
+	Planning A* 29: 1057-1072.  
+	doi: [10.1068/a291057](https://doi.org/10.1068/a291057).
 1. 1997 Rey, S.J.  "Coefficient change in integrated
-	econometric+input-output models at the regional scale." Economic
-	Systems Research 9: 307-339.
+	econometric+input-output models at the regional scale." *Economic
+	Systems Research* 9: 307-339.  
+	doi: [10.1080/09535319700000029](https://doi.org/10.1080/09535319700000029).
 1. 1997 Rey, S.J. and B. Dev. "Integrating regional econometric and
-	input-output models in a multiregional context."  Growth and
-	Change 28: 222-243.
+	input-output models in a multiregional context."  *Growth and
+	Change* 28: 222-243.  
+	doi: [10.1111/j.1468-2257.1997.tb00771.x](https://doi.org/10.1111/j.1468-2257.1997.tb00771.x).
 1. 1997 Anselin, L. and S.J. Rey.  "Introduction to the special issue on
-	spatial econometrics." International Regional Science Review
-	20: 1-7.
+	spatial econometrics." *International Regional Science Review*
+	20: 1-7.  
+	doi: [10.1177/016001769702000101](https://doi.org/10.1177/016001769702000101).
 1. 1996 Clement, N. and S.J. Rey, "The San Diego-Tijuana Region."
-	Transnational Regional Economic Development - North America,
-	Proceedings, 15-19.
+	*Transnational Regional Economic Development - North America,
+	Proceedings* 15-19.
 1. 1996 Frank, B., R. Wright, and S.J. Rey, "Linking Preference Analysis
-	Techniques and GIS for Fire Fuel Management." GIS/LIS 96' Proceedings,
+	Techniques and GIS for Fire Fuel Management." *GIS/LIS 96' Proceedings*
 	1124-1140.
 1. 1995 Florax, R.J.G.M. and S. Rey. "The impact of misspecified spatial
 	interaction structure in regression models." In In L.  Anselin and
-	R.J.G.M. Florax (eds.) New Directions in Spatial Analysis.
-	Springer Verlag, Berlin.
+	R.J.G.M. Florax (eds.) *New Directions in Spatial Analysis*.
+	Springer Verlag, Berlin.  
+	doi: [10.1007/978-3-642-79877-1_5](https://doi.org/10.1007/978-3-642-79877-1_5).
 1. 1991 Anselin, L. and S. Rey.  "Properties of tests for spatial
-	dependence in linear regression models." Geographical Analysis
-	23: 112-131.
+	dependence in linear regression models." *Geographical Analysis*
+	23: 112-131.  
+	doi: [10.1111/j.1538-4632.1991.tb00228.x](https://doi.org/10.1111/j.1538-4632.1991.tb00228.x).
 1. 1990 Anselin, L., S.J. Rey and U. Deichmann. "The implementation of
 	integrated models in small regions." In L. Anselin and M. Madden eds.
-	New Directions in Regional Analysis: Integrated and
-	Multiregional Approaches.  Belhaven, London.
+	*New Directions in Regional Analysis: Integrated and
+	Multiregional Approaches*.  Belhaven, London.
 1. 1989 Anselin, L. and S. Rey. "Issues in the specification of an
 	integrated multiregional model for a system of small regions."
-	Sistemi Urbani 2: 177-201.
+	*Sistemi Urbani* 2: 177-201.
 
 #### Technical Reports
 1. 2010 Rey, S.J. and L. Anselin. Spatial Linkages and Urban Economic Development.
