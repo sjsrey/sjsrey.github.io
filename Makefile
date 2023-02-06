@@ -36,7 +36,7 @@ plain_html:
 	cat p1.md presentations.md grants.md teaching.md > p2.md
 	cat p2.md service.md > full.md
 	rm p1.md p2.md
-	pandoc full.md -o rey_cv.htme
+	pandoc full.md -o rey_cv.html
 
 latex:
 	cat appointments.md pubs.md > p1.md
