@@ -43,7 +43,7 @@ latex:
 	cat p1.md presentations.md grants.md teaching.md > p2.md
 	cat p2.md service.md > full.md
 	rm p1.md p2.md
-	pandoc -N full.md -o full.tex
+	pandoc  -V colorlinks=true  -V linkcolor=blue  -N full.md -o full.tex
 	sed s/section{/section\*{/ <full.tex >tmp
 	mv tmp full.tex
 	cat newhead.tex full.tex newfooter.tex > rey_cv.tex
