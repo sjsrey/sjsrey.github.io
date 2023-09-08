@@ -22,7 +22,7 @@
 ### Academic Appointments
 
 - Founding Director, Center for Open Geographical Science, San Diego State University
-- Professor, Department of Geoography, San Diego State University
+- Professor, Department of Geography, San Diego State University
 
 #### Prior Academic Appointments
 

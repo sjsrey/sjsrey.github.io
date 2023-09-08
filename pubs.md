@@ -1,6 +1,6 @@
 #### Books and Edited Volumes
-1. Rey, S.J., D. Arribas-Bel, and L.J. Wolf, Geographical Data
-   Science with Python. CRC Press, Boca Raton. In press.
+1. 2023 Rey, S.J., D. Arribas-Bel, and L.J. Wolf, Geographical Data
+   Science with Python. CRC Press, Boca Raton. 
 1. 2022 Rey, S.J. and R.S. Franklin (eds.) Handbook of Spatial Analysis for the Social
    Sciences. Edward Elgar, Cheltenham.
 1. 2014 Anselin, L. and S.J. Rey, Modern Spatial Econometrics in Practice: A Guide to GeoDa, GeoDaSpace and PySAL. GeoDa Press, Chicago.
@@ -9,6 +9,11 @@
 1. 2002 Anselin, L. and S.J. Rey (eds.), New Tools for Spatial Data Analysis: Proceedings of a Workshop. Center for Spatially Integrated Social Science, University of California, Santa Barbara (CD-ROM).
 
 #### Refereed Journal Articles and Book Chapters
+1. 2023 Rey, S.J. "Intersectional urban dynamics: A joint Markov chains approach." Letters in Spatial and Resource Sciences. In press.
+1. 2023 Knaap, E. and S.J. Rey. "Segregated by design? Street network
+   topological structure and the measurement of urban segregation."
+   Environment and Planning B; Urban Analysis and City Science.
+   doi: [10.1177/23998083231197956](https://doi.org/10.1177/23998083231197956).
 1. 2023 Rey, S.J. and E. Casimiro Vieyra. "Spatial inequality and place mobility
    in Mexico: 2000–2015." *Journal of Applied Geography*.  
    doi: [10.1016/j.apgeog.2023.102871](https://doi.org/10.1016/j.apgeog.2023.102871).

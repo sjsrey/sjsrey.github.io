@@ -49,7 +49,7 @@ latex:
 	cat newhead.tex full.tex newfooter.tex > rey_cv.tex
 	sed 's/\\textasciitilde{}/\\~/g' < rey_cv.tex > tmp
 	mv tmp rey_cv.tex
-	cp ~/Documents/v/vitae/vitae/rey_cv.pdf   ~/Documents/w/web/sjsrey.github.io/files/.  
+	#cp ~/Documents/v/vitae/vitae/rey_cv.pdf   ~/Documents/w/web/sjsrey.github.io/files/.  
 	pdflatex rey_cv.tex
 	rm full.tex *.log *.aux 
 
