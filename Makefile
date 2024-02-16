@@ -23,11 +23,11 @@ blog:
 	cat p2.md service.md > full.md
 	rm p1.md p2.md
 	cat cv.head full.md > cv.md
-	cp cv.md ../sjsrey.github.io/_pages/.
-	cp rey_cv.pdf ../sjsrey.github.io/files/.
-	cat pubs.head pubs.md > ../sjsrey.github.io/_pages/publications.md
-	cat talks.head presentations.md > ../sjsrey.github.io/_pages/talks.md
-	cat teaching.head teaching.md > ../sjsrey.github.io/_pages/teaching.md
+	cp cv.md ~/para/1_projects/sjsrey.github.io/_pages/.
+	cp rey_cv.pdf ~/para/1_projects/sjsrey.github.io/files/.
+	cat pubs.head pubs.md > ~/para/1_projects/sjsrey.github.io/_pages/publications.md
+	cat talks.head presentations.md > ~/para/1_projects/sjsrey.github.io/_pages/talks.md
+	cat teaching.head teaching.md > ~/para/1_projects/sjsrey.github.io/_pages/teaching.md
 
 
 
@@ -50,7 +50,7 @@ latex:
 	sed 's/\\textasciitilde{}/\\~/g' < rey_cv.tex > tmp
 	mv tmp rey_cv.tex
 	pdflatex rey_cv.tex
-	cp rey_cv.pdf   ../sjsrey.github.io/files/.  
+	cp cv.md ~/para/1_projects/sjsrey.github.io/_pages/.
 	rm full.tex *.log *.aux 
 
 latex_linux:

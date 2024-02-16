@@ -56,8 +56,8 @@ redirect_from:
 
 ### Editorial Appointments
 
-- 2018-- Editorial board member, Annals Association of American Geographers
 - 2018-- Editorial board member, Geographical Analysis
+- 2018--23 Editorial board member, Annals Association of American Geographers
 - 2018--20 Editorial board member, Applied Geography
 - 2014--17 Editor, Geographical Analysis
 - 1999--14 Editor, International Regional Science Review
@@ -106,11 +106,18 @@ Geo-Information.
 1. 2002 Anselin, L. and S.J. Rey (eds.), New Tools for Spatial Data Analysis: Proceedings of a Workshop. Center for Spatially Integrated Social Science, University of California, Santa Barbara (CD-ROM).
 
 #### Refereed Journal Articles and Book Chapters
-1. 2023 Rey, S.J. "Intersectional urban dynamics: A joint Markov chains approach." *Letters in Spatial and Resource Sciences*. In press.
+
+1. 2024 Xiong, N., Y.D. Wei, S.J. Rey. "Urban sprawl and racial inequality in
+   intergenerational mobility." *Journal of Economic Geography* doi: [10.1093/jeg/lbad039](http://dx.doi.org/10.1093/jeg/lbad039).
+1. 2023 Rey, S.J. "Intersectional urban dynamics: A joint Markov chains
+   approach." *Letters in Spatial and Resource Sciences*. doi: [10.1007/s12076-023-00356-6](https://doi.org/10.1007/s12076-023-00356-6).
 1. 2023 Knaap, E. and S.J. Rey. "Segregated by design? Street network
    topological structure and the measurement of urban segregation."
    *Environment and Planning B; Urban Analysis and City Science*.
    doi: [10.1177/23998083231197956](https://doi.org/10.1177/23998083231197956).
+1. 2023 Alrashid, H., A. Magdy, S. Rey. "Statistical inference for spatial
+   regionalization." *SIGSPATIAL '23': Proceedings of the 31st ACM Conference on
+   Advances in Geographic Information Systems* 65: 1-12. doi: [10.1145/3589132.3625608](https://doi.org/10.1145/3589132.3625608).
 1. 2023 Rey, S.J. and E. Casimiro Vieyra. "Spatial inequality and place mobility
    in Mexico: 2000–2015." *Journal of Applied Geography*.  
    doi: [10.1016/j.apgeog.2023.102871](https://doi.org/10.1016/j.apgeog.2023.102871).
@@ -933,6 +940,12 @@ doi: [journl/v33y2011p107-135.html](https://ideas.repec.org/a/tou/journl/v33y201
 
 #### Conference Participation and Presentations
 
+1. 2024 Rey, S.J. "Intersectional urban dynamics: A joint Markov chains
+   framework." Western Regional Science Association. Monterey, CA. February.
+1. 2024 Rey, S.J. "Great Minds in Regional Science on Arthur Getis." Western
+   Regional Science Association. Monterey, CA. February.
+1. 2024 Skrah, D., S.J. Rey. "Neighborhood fragmentation dynamics: A comparative
+   perspective." Western Regional Science Association. Monterey, CA. February.
 1. 2023 Rey, S.J., E. Knaap, Z. Neal, C. Andris. "GeoGraphs: A computational
    framework for spatial social networks." International Network for Social
    Network Analysi Sunbelt Conference. Portland, OR. June.
@@ -1370,7 +1383,7 @@ GeoPython. Basil, Switzerland. June.
 ### Research Grants and Contracts
 - 2021-24 Neighborhoods and Education. The Bill and Melinda Gates Foundation.
   Principal Investigator ($534,000).
-- 2021-23 Encoding Geography - Scaling up an RPP to achieve inclusive geocomputational education. Co-Principal Investigator. Sponsor: National Science Foundation ($400,856).
+- 2021-24 Encoding Geography - Scaling up an RPP to achieve inclusive geocomputational education. Co-Principal Investigator. Sponsor: National Science Foundation ($400,856).
 - 2020-25 Colorado Adoption/Twin Study of Lifespan behavioral development & cognitive aging (CATSLife2). Co-Investigator. Sponsor: National Institute On Aging  ($11,308,000). 
 - 2018-22 RIDIR: Scalable Geospatial Analytics for Social Science Research. Principal Investigator. Sponsor: National Science Foundation ($1,000,000).
 - 2018-23 Comparative Regional Inequality Dynamics: Multiscalar and Multinational Perspectives. Principal Investigator. Sponsor: National Science Foundation ($327,513).
@@ -1513,6 +1526,8 @@ Sponsor: Research, Scholarly and
 ### Courses Taught
 
 #### Short and Invited Courses
+- Spatial Data Science with PySAL (WRSA 2024, February)
+- Spatial Data Science with PySAL (NARSC 2023, November)
 - Spatial Inequality Analytics with PySAL (IALE 2022, April)
 - Spatial Data Analysis with PySAL (SciPy India 2020, December)
 - Spatial Data Science with PySAL (NARSC 2020, San Diego, November)

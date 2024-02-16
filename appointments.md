@@ -8,11 +8,12 @@
 ### Honors and Awards
 
 - 2017 David Boyce Award for Service to Regional Science. North American Regional Science Council.
-- 2016 Elected Fellow, Regional Science Association International
-- 2016 Research Award, University Consortium for Geographic Information Science
+- 2016 Elected Fellow, Regional Science Association International.
+- 2016 Research Award, University Consortium for Geographic Information Science.
 - 2015 Outstanding Service Award, Spatial Analysis and Modeling Specialty Group, Association of American Geographers.
-- 2014 President, Western Regional Science Association
-- 2007- Fellow, Spatial Econometrics Association
+- 2015 Fellow, Western Regional Science Association.
+- 2014 President, Western Regional Science Association.
+- 2007- Fellow, Spatial Econometrics Association.
 - 1999-00 Faculty Fellow. Center on Computational Science and
  Engineering. San Diego State University.
 - 1998 Geoffrey J.D. Hewings Distinguished Young Scholars
@@ -42,8 +43,8 @@
 
 ### Editorial Appointments
 
-- 2018-- Editorial board member, Annals Association of American Geographers
 - 2018-- Editorial board member, Geographical Analysis
+- 2018--23 Editorial board member, Annals Association of American Geographers
 - 2018--20 Editorial board member, Applied Geography
 - 2014--17 Editor, Geographical Analysis
 - 1999--14 Editor, International Regional Science Review
