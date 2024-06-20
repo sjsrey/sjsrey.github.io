@@ -14,6 +14,7 @@ draft: false
 ### Courses Taught
 
 #### Short and Invited Courses
+- Spatial Data Science and Econometrics with Python (Spatial Economics Workshop 2024, Grenoble, France)
 - Spatial Data Analysis with PySAL (SciPy India 2020, December)
 - Spatial Data Science with PySAL (NARSC 2020, San Diego, November)
 - Spatial Data Science with PySAL (SpatialAPI 2020, Seattle, October)
