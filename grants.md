@@ -1,7 +1,9 @@
 
 ### Research Grants and Contracts
+- 2024-26 POSE: Phase II: An Open Source Ecosystem for Spatial Data Science.
+    Principal Investigator. Sponsor: National Science Foundation ($1,484,914).
 - 2024-26  Spatial Homogeneity Learning Models with Applications to Socioeconomic Problems. Co-Principal Investigator. Sponsor: National Science Foundation ($500,000).
-- 2021-24 Neighborhoods and Education. The Bill and Melinda Gates Foundation.  Principal Investigator ($534,000).
+- 2021-24 Neighborhoods and Education. Principal Investigator. Sponsor: The Bill and Melinda Gates Foundation  ($533,000).
 - 2021-24 Encoding Geography - Scaling up an RPP to achieve inclusive geocomputational education. Co-Principal Investigator. Sponsor: National Science Foundation ($400,856).
 - 2020-25 Colorado Adoption/Twin Study of Lifespan behavioral development & cognitive aging (CATSLife2). Co-Investigator. Sponsor: National Institute On Aging  ($11,308,000). 
 - 2018-22 RIDIR: Scalable Geospatial Analytics for Social Science Research. Principal Investigator. Sponsor: National Science Foundation ($1,000,000).

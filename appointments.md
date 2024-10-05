@@ -7,7 +7,7 @@
   
 ### Honors and Awards
 
-- 2024 Fellow, Amercian Association for the Advancement of Science.
+- 2023 Fellow, Amercian Association for the Advancement of Science.
 - 2017 David Boyce Award for Service to Regional Science. North American Regional Science Council.
 - 2016 Elected Fellow, Regional Science Association International.
 - 2016 Research Award, University Consortium for Geographic Information Science.

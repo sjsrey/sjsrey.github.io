@@ -21,7 +21,7 @@ redirect_from:
   
 ### Honors and Awards
 
-- 2024 Fellow, Amercian Association for the Advancement of Science.
+- 2023 Fellow, Amercian Association for the Advancement of Science.
 - 2017 David Boyce Award for Service to Regional Science. North American Regional Science Council.
 - 2016 Elected Fellow, Regional Science Association International.
 - 2016 Research Award, University Consortium for Geographic Information Science.
@@ -108,24 +108,47 @@ Geo-Information.
 1. 2002 Anselin, L. and S.J. Rey (eds.), New Tools for Spatial Data Analysis: Proceedings of a Workshop. Center for Spatially Integrated Social Science, University of California, Santa Barbara (CD-ROM).
 
 #### Refereed Journal Articles and Book Chapters
+
+1. 2024 Rey, S.J., E. Knaap, R. Wei, D. Skrah. "Measuring spatial congruence in
+   the school-neighborhood nexus." *Applied Spatial Analysis and Policy*.  
+   doi: [10.1007/s12061-024-09603-9](https://link.springer.com/article/10.1007/s12061-024-09603-9)
+1. 2024 Nelson, T., A.E. Frazier, P. Kedron, S. Dodge, B. Zhao, M. Goodchild,
+   A. Murray, S. Battersby, L. Bennett, J.I Blanford, C. Cabrera-Amau,
+   C. Claramunt, R. Franklin, J. Holler, C. Koylu, A. Lee, S. Manson,
+   G. McKenzie, H. Miller, T. Oshan, S. Rey, F. Rowe, S, Salap-Ayca, E. Shook,
+   S. Spielman, W. Xu, S. Wilson. "A Research Agenda for GIScience in a Time of
+   Disruptions." *International Journal of Geographic Information
+   Science*. Forthcoming.
+1. 2024 Murray, A.T., L. Anselin,  S.J. Rey. ""Arthur Getis: a legend in
+   geographical systems." *Journal of Geographical Systems* 26, 181–190.  
+   doi: [10.1007/s10109-024-00443-2](https://doi.org/10.1007/s10109-024-00443-2)
 1. 2024 Embury, J., A. Nara, S.J. Rey, M. Tsou, S. Ghanipoor
    Machiani. "Detecting synthetic population bias using a spatially-oriented
    framework and independent validation data." *International Journal of
    Geographic Information Science*. Forthcoming.
 1. 2024 Knaap, E. and S.J. Rey. "Measuring two decades of urban spatial
    structure: The evolution of agglomeration economies in American
-   metros." *Computers, Environment and Urban Systems* doi: [10.1016/j.compenvurbsys.2024.102116](https://doi.org/10.1016/j.compenvurbsys.2024.102116).
+   metros." *Computers, Environment and Urban Systems*.  
+   doi: [10.1016/j.compenvurbsys.2024.102116](https://doi.org/10.1016/j.compenvurbsys.2024.102116).
 1. 2024 Xiong, N., Y.D. Wei, S.J. Rey. "Urban sprawl and racial inequality in
-   intergenerational mobility." *Journal of Economic Geography* doi: [10.1093/jeg/lbad039](http://dx.doi.org/10.1093/jeg/lbad039).
+   intergenerational mobility." *Journal of Economic Geography*.  
+   doi: [10.1093/jeg/lbad039](http://dx.doi.org/10.1093/jeg/lbad039).
+1. 2024 Kang, Yunfan, Yongyi Liu, Hussah Alrashid, Akash Bilgi, Siddhant Purohit,
+   Ahmed Mahmood, Sergio Rey, and Amr Magdy. “Pyneapple-R: Scalable and
+   Expressive Spatial Regionalization.” In 2024 IEEE 40th International
+   Conference on Data Engineering (ICDE), 5497–5500. Utrecht, Netherlands:
+   IEEE. https://doi.org/10.1109/ICDE60146.2024.00437.
 1. 2023 Rey, S.J. "Intersectional urban dynamics: A joint Markov chains
-   approach." *Letters in Spatial and Resource Sciences*. doi: [10.1007/s12076-023-00356-6](https://doi.org/10.1007/s12076-023-00356-6).
+   approach." *Letters in Spatial and Resource Sciences*.  
+   doi: [10.1007/s12076-023-00356-6](https://doi.org/10.1007/s12076-023-00356-6).
 1. 2023 Knaap, E. and S.J. Rey. "Segregated by design? Street network
    topological structure and the measurement of urban segregation."
-   *Environment and Planning B; Urban Analysis and City Science*.
+   *Environment and Planning B; Urban Analysis and City Science*.  
    doi: [10.1177/23998083231197956](https://doi.org/10.1177/23998083231197956).
 1. 2023 Alrashid, H., A. Magdy, S. Rey. "Statistical inference for spatial
    regionalization." *SIGSPATIAL '23': Proceedings of the 31st ACM Conference on
-   Advances in Geographic Information Systems* 65: 1-12. doi: [10.1145/3589132.3625608](https://doi.org/10.1145/3589132.3625608).
+   Advances in Geographic Information Systems* 65: 1-12.  
+   doi: [10.1145/3589132.3625608](https://doi.org/10.1145/3589132.3625608).
 1. 2023 Rey, S.J. and E. Casimiro Vieyra. "Spatial inequality and place mobility
    in Mexico: 2000–2015." *Journal of Applied Geography*.  
    doi: [10.1016/j.apgeog.2023.102871](https://doi.org/10.1016/j.apgeog.2023.102871).
@@ -823,6 +846,9 @@ doi: [journl/v33y2011p107-135.html](https://ideas.repec.org/a/tou/journl/v33y201
 
 #### Invited Lectures
 1. 2024 Rey, S.J. "The school-neighborhood nexus: New spatial analytical
+   perspectives and empirical insight." Plenary, Spatial Econometrics workshop,
+   Grenoble, France. May.
+1. 2024 Rey, S.J. "The school-neighborhood nexus: New spatial analytical
    perspectives and empirical insight." National Science Foundation, Directorate
    for Social, Economic and Behavioral Sciences Distinguished Lecture. May.
 1. 2021 Rey, S.J. "Big Code." Geographical Analysis Plenary. Association of American Geographers. Virtual. April.
@@ -1392,8 +1418,10 @@ GeoPython. Basil, Switzerland. June.
    meeting, San Diego, CA, April.
 
 ### Research Grants and Contracts
-- 2021-24 Neighborhoods and Education. The Bill and Melinda Gates Foundation.
-  Principal Investigator ($534,000).
+- 2024-26 POSE: Phase II: An Open Source Ecosystem for Spatial Data Science.
+    Principal Investigator. Sponsor: National Science Foundation ($1,484,914).
+- 2024-26  Spatial Homogeneity Learning Models with Applications to Socioeconomic Problems. Co-Principal Investigator. Sponsor: National Science Foundation ($500,000).
+- 2021-24 Neighborhoods and Education. Principal Investigator. Sponsor: The Bill and Melinda Gates Foundation  ($533,000).
 - 2021-24 Encoding Geography - Scaling up an RPP to achieve inclusive geocomputational education. Co-Principal Investigator. Sponsor: National Science Foundation ($400,856).
 - 2020-25 Colorado Adoption/Twin Study of Lifespan behavioral development & cognitive aging (CATSLife2). Co-Investigator. Sponsor: National Institute On Aging  ($11,308,000). 
 - 2018-22 RIDIR: Scalable Geospatial Analytics for Social Science Research. Principal Investigator. Sponsor: National Science Foundation ($1,000,000).
@@ -1537,19 +1565,21 @@ Sponsor: Research, Scholarly and
 ### Courses Taught
 
 #### Short and Invited Courses
-- Spatial Data Science with PySAL (WRSA 2024, February)
-- Spatial Data Science with PySAL (NARSC 2023, November)
-- Spatial Inequality Analytics with PySAL (IALE 2022, April)
-- Spatial Data Analysis with PySAL (SciPy India 2020, December)
-- Spatial Data Science with PySAL (NARSC 2020, San Diego, November)
-- Spatial Data Science with PySAL (SpatialAPI 2020, Seattle, October)
-- Spatial Data Science with PySAL (SciPy 2020, Austin, Texas, July)
-- Spatial Data Science with PySAL (RSAI 2019, Pittsburgh, PA, November)
-- Geospatial Data Science with PySAL (Geocomputation 2019, Queenstown, New Zealand, September) 
-- Intermediate Geographical Data Science (SciPy 2019, Austin, Texas, July)
-- Geospatial Data Science with PySAL (FOSS4G 2019, San Diego, CA, April) 
-- Spatial Data Analysis with PySal and GeoDaSpace (RSAI 2018, San Antonio, TX, November)
-- Introduction to Geospatial Data Analysis with Python (SciPy 2018, Austin, Texas)
+- Geographic  Data Science with Python (GeoPython 2024, Basel, Switzerland)
+- Spatial Data Science and Econometrics with Python (Spatial Economics Workshop 2024, Grenoble, France)
+- Spatial Data Science with PySAL (WRSA 2024, Monterey, CA)
+- Spatial Data Science with PySAL (NARSC 2023, San Diego)
+- Spatial Inequality Analytics with PySAL (IALE 2022, Tempe, AZ)
+- Spatial Data Analysis with PySAL (SciPy India 2020)
+- Spatial Data Science with PySAL (NARSC 2020, Virtual)
+- Spatial Data Science with PySAL (SpatialAPI 2020, Seattle, WA)
+- Spatial Data Science with PySAL (SciPy 2020, Austin, TX)
+- Spatial Data Science with PySAL (RSAI 2019, Pittsburgh, PA)
+- Geospatial Data Science with PySAL (Geocomputation 2019, Queenstown, New Zealand) 
+- Intermediate Geographical Data Science (SciPy 2019, Austin, TX)
+- Geospatial Data Science with PySAL (FOSS4G 2019, San Diego, CA) 
+- Spatial Data Analysis with PySal and GeoDaSpace (RSAI 2018, San Antonio, TX)
+- Introduction to Geospatial Data Analysis with Python (SciPy 2018, Austin, TX)
 - Geospatial Data Analysis with Python (GradQuant UCR May 2018)
 - Spatial Data Science with PyData (GeoPython 2018, Basel, Switzerland)
 - Spatial Data Analysis with PySal and GeoDaSpace (RSAI 2017, Vancouver, BC)
