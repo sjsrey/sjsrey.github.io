@@ -9,7 +9,7 @@
 1. 2002 Anselin, L. and S.J. Rey (eds.), New Tools for Spatial Data Analysis: Proceedings of a Workshop. Center for Spatially Integrated Social Science, University of California, Santa Barbara (CD-ROM).
 
 #### Refereed Journal Articles and Book Chapters
-
+1. 2024 Rey, S.J., E. Knaap, Z. Neal, C. Andres. "Unraveling incommensurate spatial partitions: A bipartite braph approach to school-neighborhood  interactions and their impacts." *Network and Spatial  Economics*. Forthcoming.
 1. 2024 Knaap, K. S. Rey. "geosnap: The Geospatial Neighborhood Analysis
    Package." *Proceedings of the 23rd Python in Science Conference (SciPy 2024)*.  
    doi: [https://doi.org/10.25080/FVWM4182](https://proceedings.scipy.org/articles/FVWM4182).
