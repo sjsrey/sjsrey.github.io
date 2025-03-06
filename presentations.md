@@ -2,6 +2,9 @@
 ### Presentations
 
 #### Invited Lectures
+1. 2025 Rey, S.J. "Mind the gap and the map: Measuring distributional and
+   spatial income polarization." 12th Getis-Ord Lecture in Spatial Analysis,
+   Western Regional Science Association, Henderson, Nevada. February.
 1. 2024 Rey, S.J. "The school-neighborhood nexus: New spatial analytical
    perspectives and empirical insight." Plenary, Spatial Econometrics workshop,
    Grenoble, France. May.
