@@ -35,7 +35,7 @@
 9. 2024 Olsson, L., E. Anderson, J. Ardo, T. Crews, C. David, L. DeHaan,
    A. Hilling, A. Streit Krug, M. Palmgren, S. Rey. "What is the prospect of a
    perennial grain revolution of agriculture?" *Global Sustainability*.  
-   doi: [doi:10.1017/sus.2024.27](https://www.cambridge.org/core/journals/global-sustainability/article/what-is-the-prospect-of-a-perennial-grain-revolution-of-agriculture/B90925E656E6782E9370AA1CC6086BB9) 
+   doi: [10.1017/sus.2024.27](https://www.cambridge.org/core/journals/global-sustainability/article/what-is-the-prospect-of-a-perennial-grain-revolution-of-agriculture/B90925E656E6782E9370AA1CC6086BB9) 
 10. 2024 Nelson, T., A.E. Frazier, P. Kedron, S. Dodge, B. Zhao, M. Goodchild,
    A. Murray, S. Battersby, L. Bennett, J.I Blanford, C. Cabrera-Amau,
    C. Claramunt, R. Franklin, J. Holler, C. Koylu, A. Lee, S. Manson,
