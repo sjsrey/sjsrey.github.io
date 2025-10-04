@@ -9,8 +9,10 @@
 1. 2002 Anselin, L. and S.J. Rey (eds.), New Tools for Spatial Data Analysis: Proceedings of a Workshop. Center for Spatially Integrated Social Science, University of California, Santa Barbara (CD-ROM).
 
 #### Refereed Journal Articles and Book Chapters
+1. 2025 Wei, R., X. Feng, S.J. Rey. "Delineating school attendance boundaries to improve diversity and community integrity." *Environment and Planning B*.  
+   doi: 10.1177/23998083251389075.
 1. 2025 Rey, S.J., E. Knaap, A. Cabral, J. Syvertsen, "Exploring space-time interactions in opioid overdoses." *Geographical Analysis*.  
-    Accepted 2025-06-18.
+   doi:  [10.1111/gean.70019](https://doi.org/10.1111/gean.70019).
 1. 2025 Syvertsen, J.,  A. Cabral, E. Knaap, S.  Rey, R.A. Pollini, "The emergence of fentanyl in a stimulant landscape: Un/intentional use, social relations, and developing communities of care." *International Journal of Drug Policy*.  
    doi: [10.1016/j.drugpo.2025.104807](https://doi.org/10.1016/j.drugpo.2025.104807)
 3. 2025 Frazier, A. E., T. N. Nelson, P. K. Kedron, E. S. Shook, S. D. Dodge, A. M. Murray, 
