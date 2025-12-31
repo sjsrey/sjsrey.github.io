@@ -4,12 +4,14 @@
 1. 2022 Rey, S.J. and R.S. Franklin (eds.) Handbook of Spatial Analysis for the Social
    Sciences. Edward Elgar, Cheltenham.
 1. 2014 Anselin, L. and S.J. Rey, Modern Spatial Econometrics in Practice: A Guide to GeoDa, GeoDaSpace and PySAL. GeoDa Press, Chicago.
-1. 2010 Anselin, L. and S.J. Rey (eds.), Perspectives on Spatial Data Analysis. Springer Verlag, Berlin. 
+1. 2010 Anselin, L. and S.J. Rey (eds.), Perspectives on Spatial Data Analysis. Springer Verlag, Berlin. q
 1. 2004 Anselin, L., R.J.G.M. Florax and S.J. Rey (eds.), Advances in Spatial Econometrics. Methodology, Tools and Applications. Springer Verlag, Berlin.
 1. 2002 Anselin, L. and S.J. Rey (eds.), New Tools for Spatial Data Analysis: Proceedings of a Workshop. Center for Spatially Integrated Social Science, University of California, Santa Barbara (CD-ROM).
 
 #### Refereed Journal Articles and Book Chapters
-1. 2025 Embury, J. A. Nara, K. León, T. Herman, S. Rey & M. Solem. "Assessing the Effects of Geocomputation Lessons on Secondary School Students’ Perceptions of Geography and Computer Science",
+1. 2025 Rey, S. J. "Mind the gap and the map: Measuring distributional and spatial income polarization", *Spatial Economic Analysis*, Accepted.
+1. 2025 Trubenstein, P., S. Pahlen, R. Corley, S. Rey, S.J. Wadsworth, C.A. Reynolds "Cognitive functioning in context: leisure activity engagement, social capital, and urbanicity-rurality interplay", *PLOS One*, Accepted.
+1. 2025 Embury, J. A. Nara, K. León, T. Herman, S. Rey & M. Solem. "Assessing the effects of geocomputation lessons on secondary school students’ perceptions of geography and computer science",
     *Annals of the American Association of Geographers*,  
     doi: [10.1080/24694452.2025.2569516](https://doi.org/10.1080/24694452.2025.2569516). 
 3. 2025 Wei, R., X. Feng, S.J. Rey. "Delineating school attendance boundaries to improve diversity and community integrity." *Environment and Planning B*.  

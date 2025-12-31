@@ -50,14 +50,13 @@ latex:
 	sed 's/\\textasciitilde{}/\\~/g' < rey_cv.tex > tmp
 	mv tmp rey_cv.tex
 	pdflatex rey_cv.tex
-	cp cv.md ~/para/1_projects/sjsrey.github.io/_pages/.
 	rm full.tex *.log *.aux
 	cat head.qmd full.md > cv.qmd
-	cp cv.qmd ~/para/1_projects/1006sjsrey-github.io/.
+	cp cv.qmd ~/projects/dev-sjsrey-github.io/.
 	cat pubhead_qmd pubs.md > publications.qmd
 	sed 's/####/##/g' publications.qmd > pubs.qmd
-	cp pubs.qmd ~/para/1_projects/1006sjsrey-github.io/publications.qmd
-	cp rey_cv.pdf ~/para/1_projects/1006sjsrey-github.io/files/.
+	cp pubs.qmd ~/projects/dev-sjsrey-github.io/publications.qmd
+	cp rey_cv.pdf ~/projects/dev-sjsrey-github.io/files/.
 
 
 latex_linux:

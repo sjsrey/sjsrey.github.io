@@ -137,6 +137,24 @@
 
 #### Conference Participation and Presentations
 
+1. 2025 Rey, S.J. "Spatial data science with PySAL." jupytercon. San Diego, October.
+1. 2025 Asomani, K. and S.J. Rey, "Economic Impact of Transitioning
+   from Annual to Perennial Wheat: Regional Input Output Analysis in
+   Salina, Kansas River Basin." North American Meetings of the Regional
+   Science Association International. Denver, Co, November.
+1. 2025 Henderson, C. and S.J. Rey, "The Geography of History." North American
+   Meetings of the Regional Science Association International. Denver,
+   Co, November.
+1. Huang, J. and S.J. Rey, "Exploring Gentrification: Insights from a
+   Comparative Analysis of Measures." North American Meetings of the
+   Regional Science Association International. Denver, Co, Nov 12-15
+   2025
+1. Tibbetts, T. and S.J Rey., "The Geography of Division: A Statistical
+   Tour of Polarization." North American Meetings of the Regional
+   Science Association International. Denver, Co, November.
+1. 2025 Rey, S.J. "On the distribution of a spatial polarization index."
+   North American Meetings of the Regional Science Association
+   International. Denver, Co, November.
 1. 2024 Rey, S.J. "Intersectional urban dynamics: A joint Markov chains
    framework." Western Regional Science Association. Monterey, CA. February.
 1. 2024 Rey, S.J. "Great Minds in Regional Science on Arthur Getis." Western
