@@ -136,7 +136,12 @@
    Colloquium, Department of Geography San Diego State University, December.
 
 #### Conference Participation and Presentations
-
+1. 2026 Rey, S.J. "Mind the gap and the map: Measuring distributional and
+   spatial income polarization." World Inequality Conference, Paris, May.
+1. 2026 Rey, S.J. "On the Distribution of Spatial Polarization Indices." Western Regional
+   Science Association, February.
+1. 2026 Henderson, C. and S.J. Rey, "The Geography of History: Connecting Historic
+   Preservation with Spatial Inequality." Western Regional Science Association, February.
 1. 2025 Rey, S.J. "Spatial data science with PySAL." jupytercon. San Diego, October.
 1. 2025 Asomani, K. and S.J. Rey, "Economic Impact of Transitioning
    from Annual to Perennial Wheat: Regional Input Output Analysis in
@@ -149,7 +154,7 @@
    Comparative Analysis of Measures." North American Meetings of the
    Regional Science Association International. Denver, Co, Nov 12-15
    2025
-1. Tibbetts, T. and S.J Rey., "The Geography of Division: A Statistical
+1. Tibbetts, T. and S.J Rey, "The Geography of Division: A Statistical
    Tour of Polarization." North American Meetings of the Regional
    Science Association International. Denver, Co, November.
 1. 2025 Rey, S.J. "On the distribution of a spatial polarization index."

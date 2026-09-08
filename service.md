@@ -1,6 +1,7 @@
 
 ### Service to University and Community
 #### Department/School
+- 2019- Infinite loop
 - 2018- Chair, Spatial Analysis Minor Committee
 - 2018- Member, Graduate Commitee
 - 2016 Coordinator, BS in GIS 
