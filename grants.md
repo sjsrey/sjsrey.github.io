@@ -1,6 +1,6 @@
 
 ### Research Grants and Contracts
-- 2024-26 POSE: Phase II: An Open Source Ecosystem for Spatial Data Science.
+- 2024-27 POSE: Phase II: An Open Source Ecosystem for Spatial Data Science.
     Principal Investigator. Sponsor: National Science Foundation ($1,484,914).
 - 2024-26  Spatial Homogeneity Learning Models with Applications to Socioeconomic Problems. Co-Principal Investigator. Sponsor: National Science Foundation ($500,000).
 - 2021-24 Neighborhoods and Education. Principal Investigator. Sponsor: The Bill and Melinda Gates Foundation  ($533,000).

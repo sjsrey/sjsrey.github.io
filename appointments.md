@@ -6,7 +6,7 @@
 - 1985 B.S. Environmental Science, The Richard Stockton College of New Jersey.
   
 ### Honors and Awards
-
+- 2026 Fellow, University Consortium for Geographic Information Science
 - 2023 Fellow, Amercian Association for the Advancement of Science.
 - 2017 David Boyce Award for Service to Regional Science. North American Regional Science Council.
 - 2016 Elected Fellow, Regional Science Association International.
