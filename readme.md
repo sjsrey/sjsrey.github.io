@@ -69,8 +69,17 @@ The website repo is a Quarto project (`_quarto.yml`, output in `docs/`):
 cd ~/projects/dev-sjsrey-github.io
 quarto render        # ~/opt/quarto-1.8.25/bin/quarto if not on PATH
 git add -A && git commit -m "update cv"
-git push origin
+git push origin quarto && git push forgejo quarto
+quarto publish gh-pages --no-prompt
 ```
+
+Committing and pushing the `quarto` branch only saves the source. The live
+site (https://sergerey.org) is served by GitHub Pages from the `gh-pages`
+branch, and `quarto publish gh-pages` is the step that renders and pushes to
+it. Deploys take a few minutes to appear.
+
+Push this repo too: `git push origin master && git push forgejo master`
+(`forgejo` is the default upstream for both repos).
 
 ## Legacy
 
