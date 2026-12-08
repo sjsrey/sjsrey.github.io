@@ -1,8 +1,12 @@
 full.md
-rey_cv.out
-rey_cv.pdf
 rey_cv.tex
+rey_cv.pdf
+rey_cv.docx
+rey_cv.out
+rey_cv.log
+rey_cv.aux
+body.tex
+body2.tex
 /.taskrc
-/pubhead_qmd
 /rey_cv.fdb_latexmk
 /rey_cv.fls

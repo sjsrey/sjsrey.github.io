@@ -1,28 +1,106 @@
-A Github Pages template for academic websites. This was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License. See LICENSE.md.
+# sergerey.org
 
-I think I've got things running smoothly and fixed some major bugs, but feel free to file issues or make pull requests if you want to improve the generic template / theme.
+Source for my personal website, https://sergerey.org, and for my CV. It is a
+[Quarto](https://quarto.org) website. The CV lives in `_cv/`: it builds
+`rey_cv.pdf`, and its section files are the content of the Publications,
+Talks, Teaching, Grants and CV pages. So the CV is the single place to add
+publications, talks, grants and teaching.
 
-### Note: if you are using this repo and now get a notification about a security vulnerability, delete the Gemfile.lock file. 
+## Files you edit
 
-# Instructions
+Each section of the CV is its own Markdown file in `_cv/`:
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this repository](https://github.com/academicpages/academicpages.github.io) by clicking the "fork" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](http://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+| File                    | Section                                      | Website page   |
+|-------------------------|----------------------------------------------|----------------|
+| `_cv/appointments.md`   | Education, honors, appointments, editorial   | CV             |
+| `_cv/pubs.md`           | Publications (books, articles, reports, ...) | Publications   |
+| `_cv/presentations.md`  | Presentations                                | Talks          |
+| `_cv/grants.md`         | Grants                                       | Grants         |
+| `_cv/teaching.md`       | Teaching                                     | Teaching       |
+| `_cv/service.md`        | Service                                      | CV             |
 
-See more info at https://academicpages.github.io/
+New entries go at the top of their section, e.g. in `_cv/pubs.md`:
 
-## To run locally (not on GitHub Pages, to serve on your own computer)
+```markdown
+1. 2026 Deng, J., S. Ma, S.J. Rey, G. Hu, "Title", *Journal*,
+   doi: [10.xxxx/yyyy](https://doi.org/10.xxxx/yyyy).
+```
 
-1. Clone the repository and made updates as detailed above
-1. `make serve`
+Keep the heading levels: `###` for a section, `####` for its subsections.
+The website pages rely on them.
 
-# Changelog -- bugfixes and enhancements
+The home page bio is in `index.qmd`. `_cv/newhead.tex` and
+`_cv/newfooter.tex` wrap the LaTeX for the PDF; they rarely change.
 
-There is one logistical issue with a ready-to-fork template theme like academic pages that makes it a little tricky to get bug fixes and updates to the core theme. If you fork this repository, customize it, then pull again, you'll probably get merge conflicts. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch. 
+## Pages
 
-To support this, all changes to the underlying code appear as a closed issue with the tag 'code change' -- get the list [here](https://github.com/academicpages/academicpages.github.io/issues?q=is%3Aclosed%20is%3Aissue%20label%3A%22code%20change%22%20). Each issue thread includes a comment linking to the single commit or a diff across multiple commits, so those with forked repositories can easily identify what they need to patch.
+| Page         | Source             | Content                                   |
+|--------------|--------------------|-------------------------------------------|
+| Home         | `index.qmd`        | Bio, plus the latest articles from the CV |
+| Publications | `publications.qmd` | `_cv/pubs.md`                             |
+| Talks        | `talks.qmd`        | `_cv/presentations.md`                    |
+| Teaching     | `teaching.qmd`     | `_cv/teaching.md`                         |
+| Grants       | `grants.qmd`       | `_cv/grants.md`                           |
+| CV           | `cv.qmd`           | `_cv/full.md`, plus a link to the PDF     |
+
+The pages pull the section files in with `{{< include _cv/... >}}`. Quarto
+ignores `_`-prefixed directories, so the files in `_cv/` are not rendered as
+pages of their own. Two Lua filters adapt them:
+
+- `filters/cv-section.lua` drops a section's own `###` heading (the page title
+  replaces it) and promotes `####` subsections to `##`.
+- `filters/cv-latest.lua` replaces a `::: {.cv-latest section="..." n=3}` div
+  on the home page with the first `n` items of that CV section.
+
+## Building
+
+Requires [pixi](https://pixi.sh), which supplies Quarto and tectonic.
+
+```sh
+pixi run preview     # build the CV and serve a live-reloading preview
+pixi run render      # build the CV and render the site into docs/
+pixi run publish     # build the CV, render, and push to gh-pages (live site)
+pixi run build-cv    # just the CV: _cv/full.md and _cv/rey_cv.pdf
+```
+
+`build-cv` (`scripts/build-cv.sh`) runs before every render, preview or
+publish. It runs `make` in `_cv/` to concatenate the section files into
+`full.md` and build `rey_cv.pdf`, then copies the PDF to `files/rey_cv.pdf`.
+It uses a system `pandoc` and `pdflatex` if present, else Quarto's pandoc
+and tectonic. Generated files in `_cv/` are gitignored.
+
+The Makefile also works on its own:
+
+```sh
+make -C _cv          # rey_cv.pdf (also builds full.md)
+make -C _cv doc      # rey_cv.docx
+make -C _cv clean
+make -C _cv PANDOC="quarto pandoc" PDFLATEX=tectonic LATEXFLAGS=
+```
+
+`quarto preview` does not watch `_cv/`. After editing a CV file, run
+`pixi run build-cv` and then touch the affected `.qmd` page, or restart the
+preview.
+
+## Publishing
+
+GitHub Pages serves the `gh-pages` branch of `sjsrey/sjsrey.github.io`, with
+the custom domain from `CNAME`. `pixi run publish` renders the site and
+pushes the output to that branch; Quarto copies `CNAME` into the output.
+`docs/` is only local render output and is gitignored.
+
+Publishing deploys the working tree as it is, so commit the source as well
+(to `origin` and `forgejo`).
+
+## History
+
+The CV used to be a separate repo (`sjsrey/cv`). Its history was merged into
+this one at commit `76becc8`. `git log -- _cv/pubs.md` shows changes since
+that merge; for earlier ones, use the file's old path on the merged branch,
+e.g. `git log 76becc8^2 -- pubs.md`.
+
+This repo started as an [academicpages](https://academicpages.github.io)
+Jekyll site. The Jekyll files (`_config.yml`, `_layouts/`, `_includes/`,
+`_sass/`, `_pages/`, `_publications/`, `_talks/`, `Gemfile`, `Makefile`,
+`Dockerfile`, `markdown_generator/`, `talkmap*`, and similar) are no longer
+used by the Quarto build and can be removed.

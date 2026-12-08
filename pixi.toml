@@ -10,7 +10,7 @@ quarto = ">=1.5"
 tectonic = ">=0.17.0,<0.18"
 
 [tasks]
-sync-cv = { cmd = "scripts/sync-cv.sh", description = "Build the CV in $CV_DIR (default ../cv or ~/projects/cv) and stage it in _cv/ and files/" }
-render = { cmd = "quarto render", depends-on = ["sync-cv"], description = "Render the site into docs/" }
-preview = { cmd = "quarto preview", depends-on = ["sync-cv"], description = "Serve a live-reloading local preview" }
-publish = { cmd = "quarto publish gh-pages --no-prompt", depends-on = ["sync-cv"], description = "Render and push the site to the gh-pages branch (GitHub Pages source)" }
+build-cv = { cmd = "scripts/build-cv.sh", description = "Build the CV from _cv/ (full.md and rey_cv.pdf) and copy the PDF to files/" }
+render = { cmd = "quarto render", depends-on = ["build-cv"], description = "Render the site into docs/" }
+preview = { cmd = "quarto preview", depends-on = ["build-cv"], description = "Serve a live-reloading local preview" }
+publish = { cmd = "quarto publish gh-pages --no-prompt", depends-on = ["build-cv"], description = "Render and push the site to the gh-pages branch (GitHub Pages source)" }

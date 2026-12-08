@@ -1,6 +1,0 @@
----
-title: "CV"
----
-
-[Full CV (pdf)](/files/rey_cv.pdf)
-
