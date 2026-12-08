@@ -11,6 +11,12 @@ website:
         text: Home
       - href: publications.qmd
         text: Publications
+      - href: talks.qmd
+        text: Talks
+      - href: teaching.qmd
+        text: Teaching
+      - href: grants.qmd
+        text: Grants
       - href: cv.qmd
         text: CV
   page-footer:

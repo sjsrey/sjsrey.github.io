@@ -5,3 +5,9 @@ Gemfile*
 /.quarto/
 
 **/*.quarto_ipynb
+
+# staged CV sources (scripts/sync-cv.sh)
+/_cv/
+
+# rendered site; published to gh-pages by `pixi run publish`
+/docs/

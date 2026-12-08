@@ -1,0 +1,7 @@
+---
+title: "Teaching"
+filters:
+  - filters/cv-section.lua
+---
+
+{{< include _cv/teaching.md >}}

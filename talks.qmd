@@ -1,0 +1,7 @@
+---
+title: "Talks"
+filters:
+  - filters/cv-section.lua
+---
+
+{{< include _cv/presentations.md >}}

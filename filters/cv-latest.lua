@@ -1,10 +1,10 @@
 -- Replace a `::: {.cv-latest section="..." n=3}` div with the first n items
--- of the ordered list that follows the matching heading in cv.qmd, so the
+-- of the ordered list that follows the matching heading in _cv/full.md, so the
 -- home page stays in sync with the CV.
 
 local function read_cv()
   local dir = (quarto and quarto.project and quarto.project.directory) or "."
-  local path = pandoc.path.join({ dir, "cv.qmd" })
+  local path = pandoc.path.join({ dir, "_cv", "full.md" })
   local f = io.open(path, "r")
   if not f then
     quarto.log.warning("cv-latest: cannot open " .. path)
@@ -42,6 +42,6 @@ function Div(el)
     end
   end
 
-  quarto.log.warning("cv-latest: no list found under heading '" .. tostring(section) .. "' in cv.qmd")
+  quarto.log.warning("cv-latest: no list found under heading '" .. tostring(section) .. "' in _cv/full.md")
   return nil
 end
