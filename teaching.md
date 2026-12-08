@@ -2,6 +2,7 @@
 ### Courses Taught
 
 #### Short and Invited Courses
+- PySAL Workshop (NARSC 2026, Philadelphia, PA)
 - Geographic  Data Science with Python (GeoPython 2024, Basel, Switzerland)
 - Spatial Data Science and Econometrics with Python (Spatial Economics Workshop 2024, Grenoble, France)
 - Spatial Data Science with PySAL (WRSA 2024, Monterey, CA)
@@ -136,13 +137,10 @@
 - 1998 Long Gen Ying. Modeling the Temporal and the Spatial Dynamics of Chinese
   Economic Growth. SDSU-UCSB Joint Doctoral Program.
 
-#### Masters In Progress
-- Kwasi Asomani.* San Diego State University
-- Carli Henderson.* San Diego State University
-- Trevor Tibbetts.* San Diego State University
-
-
 #### Masters Completed
+- 2026 Kwasi Asomani.* San Diego State University
+- 2026 Carli Henderson.* San Diego State University
+- 2026 Trevor Tibbetts.* San Diego State University
 - 2021 Jessica Embury. San Diego State University
 - 2017 Sizhe Wang.* Arizona State University
 - 2015 Michael Bochnovic. Arizona State University.

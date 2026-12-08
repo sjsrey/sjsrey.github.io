@@ -2,6 +2,9 @@
 ### Presentations
 
 #### Invited Lectures
+1. 2026 Rey, S.J. "Who Builds the Map? Twenty-Five Years of Open Source Spatial
+   Analysis." GIS Day, Temple University, Philadelphia,
+   Pennsylvania. November.
 1. 2025 Rey, S.J. "Mind the gap and the map: Measuring distributional and
    spatial income polarization." 12th Getis-Ord Lecture in Spatial Analysis,
    Western Regional Science Association, Henderson, Nevada. February.
@@ -136,6 +139,21 @@
    Colloquium, Department of Geography San Diego State University, December.
 
 #### Conference Participation and Presentations
+1. 2026 Rey, S.J. "Spatial Polarization: Cohesion and Separation." North
+   American Meetings of the Regional Science Association International.
+   Philadelphia, PA, November.
+1. 2026 Knaap, E. and S.J. Rey, "Separated, Polarized, and Factioned? The
+   Spatial Scale of Income Segregation in the U.S. from 2010 to 2025." North
+   American Meetings of the Regional Science Association International.
+   Philadelphia, PA, November.
+1. 2026 Henderson, C. and S.J. Rey, "The Geography of History: Investigating
+   Connections Between HOLC Redlining and the Spatial Distribution of the
+   National Register of Historic Places." North American Meetings of the
+   Regional Science Association International. Philadelphia, PA, November.
+1. 2026 Skrah, D. and S.J. Rey, "The Neighborhood Signal in Charter School
+   Geography: Identifying Salient Features with Classification Trees." North
+   American Meetings of the Regional Science Association International.
+   Philadelphia, PA, November.
 1. 2026 Rey, S.J. "Mind the gap and the map: Measuring distributional and
    spatial income polarization." World Inequality Conference, Paris, May.
 1. 2026 Rey, S.J. "On the Distribution of Spatial Polarization Indices." Western Regional
