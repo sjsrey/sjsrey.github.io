@@ -1,27 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://sergerey.org/teaching.html</loc>
+    <lastmod>2026-12-08T21:39:07.675Z</lastmod>
+  </url>
+  <url>
     <loc>https://sergerey.org/publications.html</loc>
-    <lastmod>2026-11-04T18:14:46.140Z</lastmod>
+    <lastmod>2026-12-08T20:45:01.707Z</lastmod>
   </url>
   <url>
     <loc>https://sergerey.org/cv.html</loc>
-    <lastmod>2026-11-04T18:14:46.128Z</lastmod>
+    <lastmod>2026-12-08T20:48:36.269Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sergerey.org/grants.html</loc>
+    <lastmod>2026-12-08T20:45:01.713Z</lastmod>
   </url>
   <url>
     <loc>https://sergerey.org/markdown_generator/readme.html</loc>
-    <lastmod>2025-03-06T00:31:40.774Z</lastmod>
+    <lastmod>2026-12-08T20:37:56.317Z</lastmod>
   </url>
   <url>
-    <loc>https://sergerey.org/CONTRIBUTING.html</loc>
-    <lastmod>2025-03-06T00:31:40.688Z</lastmod>
+    <loc>https://sergerey.org/talks.html</loc>
+    <lastmod>2026-12-08T21:36:22.363Z</lastmod>
   </url>
   <url>
     <loc>https://sergerey.org/CHANGELOG.html</loc>
-    <lastmod>2025-03-06T00:31:40.688Z</lastmod>
+    <lastmod>2026-12-08T20:37:56.241Z</lastmod>
   </url>
   <url>
     <loc>https://sergerey.org/index.html</loc>
-    <lastmod>2026-10-12T18:49:49.285Z</lastmod>
+    <lastmod>2026-12-08T20:41:13.212Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sergerey.org/CONTRIBUTING.html</loc>
+    <lastmod>2026-12-08T20:37:56.241Z</lastmod>
   </url>
 </urlset>
